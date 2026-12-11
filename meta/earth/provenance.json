@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "471600514a68510c1a0d42cb6966de83894befaaf2615533af1bf3b678d5c2ae",
+      "bytes": 586,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "etopo-2022-30m.i16le.gz": {
+      "sha256": "3e2bbf8e99db801e4bbbe7ddb1dd7ef6653e80e1efe277aa8d5bf870fe235cb2",
+      "bytes": 433886,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+        "author": "NOAA NCEI",
+        "record": "assets/terrain/earth-etopo/v001"
+      }
+    }
+  }
+}
