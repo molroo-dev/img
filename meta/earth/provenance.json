@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "df41dcfc04fa5c3f1fa20421674fb678e135ad045084cfc65d07bb57ec4bcd4d",
-      "bytes": 1300,
+      "sha256": "b022c44f312cdec77c4ae8865c85730b656bdf9a0029c8714ad107c0fcc08753",
+      "bytes": 1298,
       "license": "own",
       "source": {
         "kind": "handmade",
