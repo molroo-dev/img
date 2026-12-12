@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "eeec343f0d8bd2a79125be0ca25ced79fb6a748368e4d1f21b4bd2c686c1cb0a",
-      "bytes": 2140,
+      "sha256": "cacc3a23829d0c63b3933dc122ce739f5fc4ec49c91c6eeba5d9a2f4866e502b",
+      "bytes": 2990,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -42,6 +42,17 @@
       },
       "bytes": 9235559,
       "sha256": "fcaa498507ae90a788f6f6648cd167ed20698d68654396fe6d38741520cf5849"
+    },
+    "biomes-16.bin.gz": {
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+        "author": "Eric Dinerstein et al. (2017), RESOLVE",
+        "record": "assets/terrain/earth-biomes/v001"
+      },
+      "bytes": 193135,
+      "sha256": "a54ca70785760cfaa186b74fff81dc717d6f6f36647d4638f42164caa423bca1"
     }
   }
 }

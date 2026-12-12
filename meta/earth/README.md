@@ -13,3 +13,9 @@ The gzip file contains 720 × 360 signed little-endian Int16 elevations in metre
 ## Global terrain
 
 `world-32.bin.gz` replaces the regional grid for gameplay. It combines [NOAA NCEI ETOPO 2022 surface](https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif) and [Natural Earth land and lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/). The 11,520 by 5,761 byte grid starts at 180° W, 90° S and advances east then north at 1/32° intervals. Longitude wraps. Values through 47 represent fractional land cover divided by 47. Values from 48 represent inland elevation in metres as ((code - 48) / 2.2) squared. The game retains the global depth grid for bathymetry. Ulleungdo, Dokdo and the existing Maldives and Tuvalu landing areas have minimum playable sizes. Rebuild with handmade-assets/assets/terrain/earth-etopo/v003/pack.py.
+
+## Biomes
+
+`biomes-16.bin.gz` is adapted from [RESOLVE Ecoregions 2017](https://ecoregions.appspot.com/), Eric Dinerstein et al. (2017), [An Ecoregions-Based Approach to Protecting Half the Terrestrial Realm](https://doi.org/10.1093/biosci/bix014), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Original polygons](https://storage.googleapis.com/teow2016/Ecoregions2017.zip).
+
+The game rasterizes BIOME_NUM to 5,760 × 2,880 unsigned bytes with cell centres 1/16° apart. Rows run north to south and columns run east from 180° W. Nearest-neighbour padding extends up to 2° for coastal terrain without altering the water mask. Zero is unclassified. Codes 1–14 follow the original biome numbering. Colours, snow and vegetation weights are game adaptations. Rebuild with handmade-assets/assets/terrain/earth-biomes/v001/pack.py.
