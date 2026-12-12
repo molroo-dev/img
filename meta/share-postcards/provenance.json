@@ -1,0 +1,725 @@
+{
+  "version": 1,
+  "files": {
+    "amazon.jpg": {
+      "sha256": "7e3484d6e2968dc2e1136fdee76e024db4b5952ff7ced86fb59a5a7b422aa69f",
+      "bytes": 221763,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "antarctica.jpg": {
+      "sha256": "94e79a64b36bdbe46a6e68d3080e1093c174b10082f32b44218df0790a55fbea",
+      "bytes": 130518,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "autumn.jpg": {
+      "sha256": "a927634aa3ff8a98055b40243519cb9ff0a98e2f0d7814096575cd53a833550d",
+      "bytes": 196735,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "balloon.jpg": {
+      "sha256": "a41466000b85e8615f8089ee9531c5668dfafe2c981cc6616fdc7bfe8104df9d",
+      "bytes": 183357,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "battle.jpg": {
+      "sha256": "ffc2a5ab3681d3237252fc69ac53f89353cb9de6eb3962a8fb84c0699ca97d44",
+      "bytes": 188551,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "blue-lagoon.jpg": {
+      "sha256": "c0e37493dc7ec6ef4a93008be442810ee1d2691de2627cbabf9a4314ea9f20b1",
+      "bytes": 136413,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "board-game.jpg": {
+      "sha256": "f34333e67a40fb38f2ea216fa918883a6e916055eb96379d01cd90aa98f05f07",
+      "bytes": 174288,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "boat.jpg": {
+      "sha256": "ac532ca7532cb9857ed4b3f4a214dbb057d0db03f6f9d19cfe09894922943cc2",
+      "bytes": 184031,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "casino.jpg": {
+      "sha256": "cc763d1cd415b1d0f038e528f76f8eef0fdf7407882b0ee1ea2aa2b575992f20",
+      "bytes": 159346,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "cathedral.jpg": {
+      "sha256": "4302bc55aae0384317642fd4f4599d8da18d55f421cefa7a4a260203f87b987a",
+      "bytes": 175208,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "cebu.jpg": {
+      "sha256": "d6ba2af3b6bf8f1b39261fef09a55c64385ef6981c20baccbafc430764b73d07",
+      "bytes": 208829,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "church.jpg": {
+      "sha256": "e495c40357dd0d1860b0fac3822511b26a894d9b82295fe3bf6451e537236c56",
+      "bytes": 140261,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "club.jpg": {
+      "sha256": "90aeed66318160728e2ae16e41375f97d684c74e87b5780941655d5caf491a33",
+      "bytes": 175817,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "coral.jpg": {
+      "sha256": "fc1bedbac8bc368fd9378b4140ae951eb4458265e09e584e5eb2756e86e93999",
+      "bytes": 200084,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "cyberia.jpg": {
+      "sha256": "9a320ab4e62004ef27988c48f2ee842f8ca422cda0c0a33b099502158ac1c350",
+      "bytes": 157011,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "desert.jpg": {
+      "sha256": "b4a11a6d01ad0251a0755fd3f0b82c33a92e0511ec498aa594bca7f5b5e646a1",
+      "bytes": 165435,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "earth.jpg": {
+      "sha256": "69309f16a22ef2e25b5981dae6b1c6187c2dc23d6f84f39982d8f92fb06ef2fd",
+      "bytes": 133343,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "escape.jpg": {
+      "sha256": "82e2fa4b8defd91fe3b26a0785fd09a38ce14db13416b77dba5818f89893c733",
+      "bytes": 183662,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "everest.jpg": {
+      "sha256": "f72d2dc3482cb698e55366c0fbcba995c2d992b75a86ac05e8d2d384838f07f2",
+      "bytes": 152983,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "firefly.jpg": {
+      "sha256": "5de60529a048e6688ba67e3171a37dfbcf96b7e0ee09549172513c5c7f50c6b9",
+      "bytes": 177607,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "forge.jpg": {
+      "sha256": "e2f7e4a45674cefc95e8ac1d45a3dcceae607662d5a6eb827a3eb72b6d32f1c3",
+      "bytes": 187538,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "gondola.jpg": {
+      "sha256": "69af32d7b8cd5afcc32bcd5922317d1304408c95bcfbef7631e8b8776c9e3cdc",
+      "bytes": 198987,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "great-wall.jpg": {
+      "sha256": "3ded46f0a1cc28d8a22cf0a3b0025e4bb4dc52ac3a2a0116c9b274028d5ac286",
+      "bytes": 152900,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "hollywood.jpg": {
+      "sha256": "1124678051bdfd20fdf85f3192de151148d689031547c0fdc44de0701db26034",
+      "bytes": 169273,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "india.jpg": {
+      "sha256": "cb681bcb749fcfc531c557b79e84e898d93a249b5f0f1525cf5d0289b30b3567",
+      "bytes": 153527,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "jupiter.jpg": {
+      "sha256": "a033db5466ea70dd3c801254b5298e702c0fee3aa8994fde5e6ffc40beb406d1",
+      "bytes": 150273,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "machu-picchu.jpg": {
+      "sha256": "eb56f6c531d4c7b85c24fa3e85ca6fde1ab3ca9264159ce96a52eadb09619c0a",
+      "bytes": 159728,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "mars-walk.jpg": {
+      "sha256": "1a2d422d625e7550b45a65e1f58b3e029c3b01ae18b8b527bf80cd5dcd4db589",
+      "bytes": 134126,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "mars.jpg": {
+      "sha256": "a55e8eeb6fb22db6f9cf2f3b3428a507f8ec4d66bd5889b5b2f69bf4fdecaea7",
+      "bytes": 144165,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "mercury-walk.jpg": {
+      "sha256": "9fdf424154125a17eae630760aa1a488f4742f0803239c7dfbe70c1ca292ad58",
+      "bytes": 142457,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "mercury.jpg": {
+      "sha256": "c1beca96546f4ef809343ad300c8dc1c15cd9c874f51d2ab755d880996f5700c",
+      "bytes": 118144,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "mojito.jpg": {
+      "sha256": "ba486e7e2bc2f8794ac404dfea0f26a245b18bf63867ee6a7828fee26c63b4f2",
+      "bytes": 184630,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "moon-walk.jpg": {
+      "sha256": "5da495fd81816fccfc216c1dc976b627b4ce3dad4df200a5c9183ff8b33827ae",
+      "bytes": 117672,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "moon.jpg": {
+      "sha256": "3e25c4601406fa9483dd4516cda1d299a9a2f803d66f962b92141b6664f6384e",
+      "bytes": 166462,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "morocco.jpg": {
+      "sha256": "30c0ffed0128867975bb90017b1e3cde96fe1e70e8ee2b012549e01a112400d0",
+      "bytes": 206213,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "myroom.jpg": {
+      "sha256": "42b6e80bd994bfd226dfac7179b32fc0798cb2d2f901a4df296eba2d8d46cb6a",
+      "bytes": 157686,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "namibia.jpg": {
+      "sha256": "014d1d8f97f450557187ad48c474d10a6bdc17d811dde36561c10f92d190a624",
+      "bytes": 114054,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "neptune.jpg": {
+      "sha256": "f9a66ed53f2b11f7e6521788b05ecf60ba47238fd43888596a39815dbc8e92e8",
+      "bytes": 143412,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "petra.jpg": {
+      "sha256": "af46d31d6fd18e5401c28bc7d86b925007bfd86b7dcccd44a61506977eb50f43",
+      "bytes": 137811,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "prague.jpg": {
+      "sha256": "f75b0862e34f5f12ed9aed6bed1507a9369eda41df0ea436de73c327b445181a",
+      "bytes": 188157,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "pyramid.jpg": {
+      "sha256": "e5046be92990feb9bafb0aeda31a6fbb75cf24c8c872ed0ed287927c2359a2f1",
+      "bytes": 125847,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "river.jpg": {
+      "sha256": "ff6eb011d86c706e9614086c0b4775a146bd9ece917852e11fff3386d298e909",
+      "bytes": 187596,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "safari.jpg": {
+      "sha256": "281d9abc228addf9757ee922e4cef23d70b067ea907ef2b34afae4124a1210e4",
+      "bytes": 171974,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "sakura.jpg": {
+      "sha256": "f66e8046b6765420875c5ce6dfbefb705ba142b695ab4b49812b6a05fe436431",
+      "bytes": 203119,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "santorini.jpg": {
+      "sha256": "772d56e59ced9c64da97964d77a939fc6e5daea509cfc5e7242fbd10ab29030c",
+      "bytes": 137557,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "saturn.jpg": {
+      "sha256": "fbd3e09a24ea59a46ad34672b65786e47abda4c196da20cd27c3ce001030180a",
+      "bytes": 120571,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "soccer.jpg": {
+      "sha256": "ad99d626356a7bb7fcf8245c6120334ac46586c8c77a4a81a10003cdf173f352",
+      "bytes": 171336,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "space.jpg": {
+      "sha256": "030e6c24ef40c83d5f17ed370498435845adc0d84b9c28fbf32dd91e521944b5",
+      "bytes": 136598,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "spoil.jpg": {
+      "sha256": "9ef77f0f911c4a2539e26a6227c836723241f0835fa2ad2ce9ed991e1f230853",
+      "bytes": 136706,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "station.jpg": {
+      "sha256": "03c6844fd4b455ba4a7047cce43140eb87e18e7f7680e60a173c890b4c3c4023",
+      "bytes": 169105,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "temple.jpg": {
+      "sha256": "94f506bcd4223dcac003534f7e889edd0ba856fc97e6fc39d69d530b64ed3e6b",
+      "bytes": 226048,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "town.jpg": {
+      "sha256": "8d0e98e4b731091eb5ff534d4ebf3ad4e3beb5ebf19c97a42dbafe3d16740960",
+      "bytes": 187305,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "trade.jpg": {
+      "sha256": "d471334322de37b1e450562049df484dc3bc5ed13b5628f913a9ab05375f245f",
+      "bytes": 184407,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "tuvalu.jpg": {
+      "sha256": "ec2323959aec44fabc87afbf984fb9bac2ea6a0a84bdbe4902407ef3657f5412",
+      "bytes": 153226,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "uranus.jpg": {
+      "sha256": "785c9c32f0ff154e6252bd5b60b3c8710d055bf55966380e74d39c6ba13da547",
+      "bytes": 124513,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "venus-walk.jpg": {
+      "sha256": "89264556a9f1bc71117b6e5c6af0c50a0e5ba045742a3a3375a1a7cf201b8f00",
+      "bytes": 135521,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "venus.jpg": {
+      "sha256": "d654e852e7d2633fcf055a38435f29d051fd0689db09cca6293547290b2ab0cc",
+      "bytes": 102986,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "volcano.jpg": {
+      "sha256": "4fc7a545973918beed0f375722d51ef93854af0f7e19ce6e05f30d01ab7a9479",
+      "bytes": 130738,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "wedding.jpg": {
+      "sha256": "dbae89886300f6bc3bb7fc65903e5d4ebff23e05268be1c7f31d3859527948f7",
+      "bytes": 186410,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    },
+    "windmill.jpg": {
+      "sha256": "6014e0ce32b05c1620af47b42a27f0003a60f2442550719c78fd3f40e0ba070d",
+      "bytes": 164727,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v003/README.md",
+        "commit": "ca217847ff00ad6afd65685985b3260858cf2b90",
+        "tool": "OpenAI ImageGen",
+        "prompt": "../v001/recipe.json, ../v002/recipe.json"
+      }
+    }
+  }
+}
