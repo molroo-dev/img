@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "files": {
+    "balloon.webp": {
+      "sha256": "3edf26ad721eaad229d56667abfe5a2195799fd1f092df70127d4e8bb2bcbb82",
+      "bytes": 265718,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v001/README.md",
+        "commit": "eaf48984b880c84268f37a8cd12e71be9a4123ac",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
+    "firefly.webp": {
+      "sha256": "07ec70fec0f664f98436ecb7732b547b9cab2844e1e4e0745ed73e7e9cf95465",
+      "bytes": 241432,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v001/README.md",
+        "commit": "eaf48984b880c84268f37a8cd12e71be9a4123ac",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
+    "sakura.webp": {
+      "sha256": "cf25a21eb14bd16f11ea89aa76eed15def7ba6c287ae71a6e932ebd9d267f964",
+      "bytes": 292488,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v001/README.md",
+        "commit": "eaf48984b880c84268f37a8cd12e71be9a4123ac",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
+    "santorini.webp": {
+      "sha256": "8fce8d81d9c8ae56e3209995eb3d272b3d0b3b468509e66668507efb7bda6c42",
+      "bytes": 170918,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v001/README.md",
+        "commit": "eaf48984b880c84268f37a8cd12e71be9a4123ac",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
+    "saturn.webp": {
+      "sha256": "d7a382fa8926ac344e0fee2de304452950500b4084653a4b7dba5f7b9461a1c7",
+      "bytes": 145208,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v001/README.md",
+        "commit": "eaf48984b880c84268f37a8cd12e71be9a4123ac",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
+    "town.webp": {
+      "sha256": "3401ce29cce64f77dd74561cb798e0528ed75ce9f8789c46997484666aa2608c",
+      "bytes": 242540,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v001/README.md",
+        "commit": "eaf48984b880c84268f37a8cd12e71be9a4123ac",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    }
+  }
+}
