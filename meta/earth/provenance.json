@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "471600514a68510c1a0d42cb6966de83894befaaf2615533af1bf3b678d5c2ae",
-      "bytes": 586,
+      "sha256": "df41dcfc04fa5c3f1fa20421674fb678e135ad045084cfc65d07bb57ec4bcd4d",
+      "bytes": 1300,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -20,6 +20,17 @@
         "author": "NOAA NCEI",
         "record": "assets/terrain/earth-etopo/v001"
       }
+    },
+    "korea-japan.bin.gz": {
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+        "author": "NOAA NCEI and Natural Earth",
+        "record": "assets/terrain/earth-etopo/v002"
+      },
+      "bytes": 933078,
+      "sha256": "3153a2c9195656b71c2a1f9245d9c60e3d7b3f3abf3f20b6e8c76e47876fd90b"
     }
   }
 }
