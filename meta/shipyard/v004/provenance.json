@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "dinghy.png": {
+      "sha256": "d5615acfcfdf8e8906a3dbdb6130beecbfaf527fe67a13206d0509649f20f121",
+      "bytes": 122711,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "fishing.png": {
+      "sha256": "2aff0b5eaa00b88fe1a2e4425dd4c63be851ee166de1f102901259ece75ef4d8",
+      "bytes": 123652,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "liner.png": {
+      "sha256": "c36c166818858c718db2aa3b921d6af21113d30e019421c8cc5b275654b309d5",
+      "bytes": 119683,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "sailboat.png": {
+      "sha256": "e6aa059d25116927fde00e95c2bc4a921ace4745e4d830ba000856b2e174fdc7",
+      "bytes": 128213,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "submarine.png": {
+      "sha256": "2ae5395c7272084f7d6cb1b321e796841cc9fedfb5b06a41ceffa6350ee9d373",
+      "bytes": 114227,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    }
+  }
+}
