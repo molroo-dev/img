@@ -661,6 +661,18 @@
         "prompt": "recipe.json"
       }
     },
+    "switzerland.webp": {
+      "sha256": "9f7c2e4ddab52237c3fe927f1644dd0af880c84377f307894981f68aece087ff",
+      "bytes": 348096,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v009/README.md",
+        "commit": "ae7a5bd4e16bfe9b0d40454e97b62e8701a1ec16",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "temple.webp": {
       "sha256": "c83586efbd264c19ee6708c5b4510025c4474e6d062f1ebd548defc82252e9fe",
       "bytes": 339280,

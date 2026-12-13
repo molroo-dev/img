@@ -661,6 +661,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "switzerland.jpg": {
+      "sha256": "17f17277f804dee6bb2ac560d3c5c3f4ff5104adc97b73deb0ab723b8d8536d9",
+      "bytes": 267219,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v009/README.md",
+        "commit": "ae7a5bd4e16bfe9b0d40454e97b62e8701a1ec16",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "temple.jpg": {
       "sha256": "94f506bcd4223dcac003534f7e889edd0ba856fc97e6fc39d69d530b64ed3e6b",
       "bytes": 226048,
