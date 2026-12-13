@@ -265,6 +265,18 @@
         "prompt": "recipe.json"
       }
     },
+    "germany.jpg": {
+      "sha256": "eb13675c652b13fa0bf2f298a6e3e84f04f85b5dc4029ce7629ec663e2bcd832",
+      "bytes": 226404,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v006/README.md",
+        "commit": "edf42d85a4b531f3b3587f426847a00da0f24608",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "gondola.jpg": {
       "sha256": "69af32d7b8cd5afcc32bcd5922317d1304408c95bcfbef7631e8b8776c9e3cdc",
       "bytes": 198987,

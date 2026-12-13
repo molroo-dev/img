@@ -265,6 +265,18 @@
         "prompt": "recipe.json"
       }
     },
+    "germany.webp": {
+      "sha256": "2c275289bf9f0a8f0404500f855893be243f58f27b9fe8c8724c3a45c1d50db5",
+      "bytes": 309000,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v006/README.md",
+        "commit": "edf42d85a4b531f3b3587f426847a00da0f24608",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "gondola.webp": {
       "sha256": "dfa953dbd78b09ab2e980ed2976a43efe833b483554bdce2af74122027e3d4c1",
       "bytes": 265426,
