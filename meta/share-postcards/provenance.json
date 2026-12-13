@@ -529,6 +529,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "norway.jpg": {
+      "sha256": "6d9ec77fc5bc778fee16d907273b367ad2ae4df2cecc0f0e7596c14c633e0f1c",
+      "bytes": 215379,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v014/README.md",
+        "commit": "6cb49e48a31d199c389beaa536d88addf493b686",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "petra.jpg": {
       "sha256": "af46d31d6fd18e5401c28bc7d86b925007bfd86b7dcccd44a61506977eb50f43",
       "bytes": 137811,
