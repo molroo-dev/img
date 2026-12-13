@@ -505,6 +505,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "portugal.jpg": {
+      "sha256": "0c9f6901f127ec8f2ff92b2174633975e35e3ab0db4f81d9fbb28b15ef5c22f2",
+      "bytes": 253345,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v008/README.md",
+        "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "prague.jpg": {
       "sha256": "f75b0862e34f5f12ed9aed6bed1507a9369eda41df0ea436de73c327b445181a",
       "bytes": 188157,

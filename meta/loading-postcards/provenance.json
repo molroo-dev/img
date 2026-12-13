@@ -505,6 +505,18 @@
         "prompt": "recipe.json"
       }
     },
+    "portugal.webp": {
+      "sha256": "4b46e4c4d5450812cf331f6f9be1e5f8f1f318db6669ad5088919886457d460a",
+      "bytes": 313442,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v008/README.md",
+        "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "prague.webp": {
       "sha256": "525ab3e1ecd9fac7bd38eda7b13bafb07d8f3cd0c61a95d19d47ad5f04a77b50",
       "bytes": 260152,
