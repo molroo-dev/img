@@ -697,6 +697,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "southafrica.jpg": {
+      "sha256": "70372d26532c15a32fc08c65dddbd53fd226aea39b016a0a8723e6f98cca5634",
+      "bytes": 265022,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v018/README.md",
+        "commit": "2b6e66901b8699c852310c72e2f22920bd7315e4",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "space.jpg": {
       "sha256": "030e6c24ef40c83d5f17ed370498435845adc0d84b9c28fbf32dd91e521944b5",
       "bytes": 136598,

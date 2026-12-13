@@ -697,6 +697,18 @@
         "prompt": "recipe.json"
       }
     },
+    "southafrica.webp": {
+      "sha256": "327bac079783601588fe9c852ce0c204fa52139f320d736f2d865c80db687f5a",
+      "bytes": 310832,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v018/README.md",
+        "commit": "2b6e66901b8699c852310c72e2f22920bd7315e4",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "space.webp": {
       "sha256": "cc3731c7cdb6720dd953050dd473cbee27dfe90a5ebf667e0595a774b727cfcd",
       "bytes": 156622,
