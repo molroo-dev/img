@@ -445,6 +445,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "mexico.jpg": {
+      "sha256": "ff43eeb2ef4a645f004991678ccb332af2eb17778af2f35c6bc3171d81a7d60e",
+      "bytes": 251480,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v016/README.md",
+        "commit": "52aee23d2ce26bad2060bbd4f0cf155855646a0f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "mojito.jpg": {
       "sha256": "ba486e7e2bc2f8794ac404dfea0f26a245b18bf63867ee6a7828fee26c63b4f2",
       "bytes": 184630,

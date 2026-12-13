@@ -445,6 +445,18 @@
         "prompt": "recipe.json"
       }
     },
+    "mexico.webp": {
+      "sha256": "bf1107ec71f739e77423894b3546314381b8e6740d727f8a0bbc46751b83688f",
+      "bytes": 313428,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v016/README.md",
+        "commit": "52aee23d2ce26bad2060bbd4f0cf155855646a0f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "mojito.webp": {
       "sha256": "e1844554ba8fba51fe22572b2a44a96035b4b6391f6698aae7132a16adfc57a6",
       "bytes": 252700,
