@@ -313,6 +313,18 @@
         "prompt": "recipe.json"
       }
     },
+    "indonesia.webp": {
+      "sha256": "b808d5514dc08e78c68057db95bc4260712ccfaf462c04bb4062576386ad4b1a",
+      "bytes": 330316,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v005/README.md",
+        "commit": "61ac50e31d760da24d78bc85d7583f0545dfdf55",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "jupiter.webp": {
       "sha256": "51c2b101538c9f877b90e51f4ceeaf5e2a3eb5b988f9800190a0106c0b8c8914",
       "bytes": 194782,
