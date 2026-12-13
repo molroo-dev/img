@@ -253,6 +253,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "france.jpg": {
+      "sha256": "b8b68cdde8ea39c9d9f657660342e67eefd20bb1081a266c2b1317381b4f02cf",
+      "bytes": 247510,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v004/README.md",
+        "commit": "69ee937b735acf31f06512faffcf9e28c0bf428d",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "gondola.jpg": {
       "sha256": "69af32d7b8cd5afcc32bcd5922317d1304408c95bcfbef7631e8b8776c9e3cdc",
       "bytes": 198987,
