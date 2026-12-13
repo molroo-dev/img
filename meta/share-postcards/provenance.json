@@ -73,6 +73,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "belgium.jpg": {
+      "sha256": "8197d03c50646b0e7f688988eeef7fe0f61c1e1536cb536099fabe145cb3d365",
+      "bytes": 301567,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v011/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "blue-lagoon.jpg": {
       "sha256": "c0e37493dc7ec6ef4a93008be442810ee1d2691de2627cbabf9a4314ea9f20b1",
       "bytes": 136413,

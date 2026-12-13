@@ -73,6 +73,18 @@
         "prompt": "recipe.json"
       }
     },
+    "belgium.webp": {
+      "sha256": "a418e19cd57293456348887a8fd3017f457a022d8d29e9e1ab0c4a7f337403e9",
+      "bytes": 344088,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v011/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "blue-lagoon.webp": {
       "sha256": "f9a28f519235e502409d2b4b389fdda9b6e966b9fcf38c3182d3db84f58a20e9",
       "bytes": 164064,
