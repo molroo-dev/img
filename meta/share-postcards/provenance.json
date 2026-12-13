@@ -613,6 +613,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "spain.jpg": {
+      "sha256": "f4eac52315ce5fcf512e76d9e34ce3ab8b0769510a21eb4da8e183540da7ff54",
+      "bytes": 256402,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v007/README.md",
+        "commit": "51da503acd491d7468448f66e2cd90863f770de4",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "spoil.jpg": {
       "sha256": "9ef77f0f911c4a2539e26a6227c836723241f0835fa2ad2ce9ed991e1f230853",
       "bytes": 136706,

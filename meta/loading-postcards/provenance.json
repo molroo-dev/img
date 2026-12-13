@@ -613,6 +613,18 @@
         "prompt": "recipe.json"
       }
     },
+    "spain.webp": {
+      "sha256": "3a46e80a7b84e1367a2aa24325cdc58f473b9153b52660e3a26f3402fd3c231a",
+      "bytes": 315640,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v007/README.md",
+        "commit": "51da503acd491d7468448f66e2cd90863f770de4",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "spoil.webp": {
       "sha256": "94397bb17279a980e953dd18c8a5e368ad151ba130772988212b1c71afd9b2f3",
       "bytes": 160184,
