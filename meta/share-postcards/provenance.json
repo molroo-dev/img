@@ -205,6 +205,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "denmark.jpg": {
+      "sha256": "5006526e3efba3c359519e8b125acf40dc508a695184e96bca55e19d6fc9760d",
+      "bytes": 303904,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v012/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "desert.jpg": {
       "sha256": "b4a11a6d01ad0251a0755fd3f0b82c33a92e0511ec498aa594bca7f5b5e646a1",
       "bytes": 165435,

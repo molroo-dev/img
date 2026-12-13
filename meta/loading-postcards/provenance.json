@@ -205,6 +205,18 @@
         "prompt": "recipe.json"
       }
     },
+    "denmark.webp": {
+      "sha256": "8f0ac5b4e1cd20f757a1f933f8ba31d03910c56cce70356f20f4feea4ba9ab26",
+      "bytes": 342812,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v012/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "desert.webp": {
       "sha256": "49409d712617819c32ae237549b40487eb621fd052602344522d188bda7af976",
       "bytes": 249380,
