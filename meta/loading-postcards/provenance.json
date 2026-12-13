@@ -625,6 +625,18 @@
         "prompt": "recipe.json"
       }
     },
+    "russia.webp": {
+      "sha256": "c3ae11d4be6ef599340aa6327fe897c274b96ef131762392dd06ba352a316c51",
+      "bytes": 317838,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v019/README.md",
+        "commit": "a77abc7756ac22fc53c06d6faf6077af5262ba65",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "safari.webp": {
       "sha256": "25b6ee5c3b37ddd6039764631c8f23692820d8d65797c38a4cfd1c880076f176",
       "bytes": 235576,

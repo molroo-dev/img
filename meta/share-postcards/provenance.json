@@ -625,6 +625,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "russia.jpg": {
+      "sha256": "ac1ad119e7dc08e5b2cd6852bb0d9b741fc36ffb1ed9d6ecc03ea96b64100af9",
+      "bytes": 281237,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v019/README.md",
+        "commit": "a77abc7756ac22fc53c06d6faf6077af5262ba65",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "safari.jpg": {
       "sha256": "281d9abc228addf9757ee922e4cef23d70b067ea907ef2b34afae4124a1210e4",
       "bytes": 171974,
