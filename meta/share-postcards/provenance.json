@@ -25,6 +25,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "argentina.jpg": {
+      "sha256": "43afbe448d0be5c61c83366e40282f6c07241c17dabde3b70b35c5d9a9519936",
+      "bytes": 254883,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v017/README.md",
+        "commit": "a790c519d735e5e7eb2a3d36d7bc1fea21afabba",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "austria.jpg": {
       "sha256": "523bca5e13d4319d7dc571122f284e87379e8ea00569ac8da033c95f8cbb9729",
       "bytes": 251719,

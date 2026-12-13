@@ -25,6 +25,18 @@
         "prompt": "recipe.json"
       }
     },
+    "argentina.webp": {
+      "sha256": "299f18170f45f59a325cfa86871291697e449d8d7c401386056beff66bd85c50",
+      "bytes": 338702,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v017/README.md",
+        "commit": "a790c519d735e5e7eb2a3d36d7bc1fea21afabba",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "austria.webp": {
       "sha256": "989750ee261f5cf7537c037200348880b22a07dfaef0dd24d0afdedf006b0f43",
       "bytes": 345552,
