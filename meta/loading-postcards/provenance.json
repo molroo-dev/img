@@ -697,6 +697,18 @@
         "prompt": "recipe.json"
       }
     },
+    "sweden.webp": {
+      "sha256": "27f27ec64bd47ea88554d914dcdaa3767df5864d1204cff2388bd718d53fe5dc",
+      "bytes": 335506,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v013/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "switzerland.webp": {
       "sha256": "9f7c2e4ddab52237c3fe927f1644dd0af880c84377f307894981f68aece087ff",
       "bytes": 348096,

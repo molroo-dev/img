@@ -697,6 +697,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "sweden.jpg": {
+      "sha256": "43ce3c40f13be06b709fda4fe1298cfba30b82e0b5453626a6a8daaa451a6219",
+      "bytes": 337204,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v013/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "switzerland.jpg": {
       "sha256": "17f17277f804dee6bb2ac560d3c5c3f4ff5104adc97b73deb0ab723b8d8536d9",
       "bytes": 267219,
