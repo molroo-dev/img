@@ -25,6 +25,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "austria.jpg": {
+      "sha256": "523bca5e13d4319d7dc571122f284e87379e8ea00569ac8da033c95f8cbb9729",
+      "bytes": 251719,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v010/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "autumn.jpg": {
       "sha256": "a927634aa3ff8a98055b40243519cb9ff0a98e2f0d7814096575cd53a833550d",
       "bytes": 196735,

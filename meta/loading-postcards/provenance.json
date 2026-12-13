@@ -25,6 +25,18 @@
         "prompt": "recipe.json"
       }
     },
+    "austria.webp": {
+      "sha256": "989750ee261f5cf7537c037200348880b22a07dfaef0dd24d0afdedf006b0f43",
+      "bytes": 345552,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v010/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "autumn.webp": {
       "sha256": "9a05cd934ead8d5cccdfc0415d7ef450f8a77eee179827bde98e2c61b689ffb9",
       "bytes": 266210,
