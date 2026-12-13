@@ -253,6 +253,18 @@
         "prompt": "recipe.json"
       }
     },
+    "france.webp": {
+      "sha256": "915f235b5daff88beddbf31b0d3accf38ff4dbb3b27fe20d061737e307d093c0",
+      "bytes": 311570,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v004/README.md",
+        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "gondola.webp": {
       "sha256": "dfa953dbd78b09ab2e980ed2976a43efe833b483554bdce2af74122027e3d4c1",
       "bytes": 265426,
