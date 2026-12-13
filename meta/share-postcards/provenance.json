@@ -649,6 +649,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "saudi.jpg": {
+      "sha256": "f096a4d71346638f2abf94c42ba40405c4727f307d3013594da4318a1a6c6e9f",
+      "bytes": 272092,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v015/README.md",
+        "commit": "3e421d742d802d3e3f87afe338f0f636076d3504",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "soccer.jpg": {
       "sha256": "ad99d626356a7bb7fcf8245c6120334ac46586c8c77a4a81a10003cdf173f352",
       "bytes": 171336,

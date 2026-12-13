@@ -649,6 +649,18 @@
         "prompt": "recipe.json"
       }
     },
+    "saudi.webp": {
+      "sha256": "79c9e465df903965444432fd17896730f3465d40e2094cc4c530199121372d29",
+      "bytes": 323580,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v015/README.md",
+        "commit": "3e421d742d802d3e3f87afe338f0f636076d3504",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "soccer.webp": {
       "sha256": "2906457c6641087f769e8d1c119da61404e44564d1888f0919e007ff47dbe259",
       "bytes": 222854,
