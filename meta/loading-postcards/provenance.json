@@ -73,6 +73,18 @@
         "prompt": "recipe.json"
       }
     },
+    "bangladesh.webp": {
+      "sha256": "b68c601f7c4a990a48cc262b79d137dc5ea9435c7c87a26c60a4bfde08319818",
+      "bytes": 312424,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v028/README.md",
+        "commit": "1fbdedf0b1a653d6fb9a667d280eb9c2aebd3ae2",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "battle.webp": {
       "sha256": "a64ac133edf4cf59a094f710e3008a99b62622c675b80cb9b95c48413d99d1fc",
       "bytes": 254650,

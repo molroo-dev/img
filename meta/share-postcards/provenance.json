@@ -73,6 +73,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "bangladesh.jpg": {
+      "sha256": "9c4a3c6e93fd4048d852408389b44ad621834fb30e70bc2756eebf385466a600",
+      "bytes": 277045,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v028/README.md",
+        "commit": "1fbdedf0b1a653d6fb9a667d280eb9c2aebd3ae2",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "battle.jpg": {
       "sha256": "ffc2a5ab3681d3237252fc69ac53f89353cb9de6eb3962a8fb84c0699ca97d44",
       "bytes": 188551,
