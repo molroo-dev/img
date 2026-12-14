@@ -397,6 +397,18 @@
         "prompt": "recipe.json"
       }
     },
+    "iran.jpg": {
+      "sha256": "57fff413d07e6574702cc5125e7d63ef9ccd2f4dc9fe56899efefcff6af65f1d",
+      "bytes": 292560,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v026/README.md",
+        "commit": "7c6100cff7cb5fa560ad2ad3ea5dc4b55766d8a7",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "jupiter.jpg": {
       "sha256": "a033db5466ea70dd3c801254b5298e702c0fee3aa8994fde5e6ffc40beb406d1",
       "bytes": 150273,

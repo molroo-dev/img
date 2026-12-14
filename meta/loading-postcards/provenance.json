@@ -397,6 +397,18 @@
         "prompt": "recipe.json"
       }
     },
+    "iran.webp": {
+      "sha256": "10178d272c837b4f24df335634ff7031bb64230b78594564eba61ceecbc41190",
+      "bytes": 326374,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v026/README.md",
+        "commit": "7c6100cff7cb5fa560ad2ad3ea5dc4b55766d8a7",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "jupiter.webp": {
       "sha256": "51c2b101538c9f877b90e51f4ceeaf5e2a3eb5b988f9800190a0106c0b8c8914",
       "bytes": 194782,
