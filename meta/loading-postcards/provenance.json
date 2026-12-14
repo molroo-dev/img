@@ -1104,6 +1104,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "singapore.webp": {
+      "sha256": "7ac32032dc4e8c06fb0fbe27908fe80cb9d3b29a254dfcf25154ae33f8efc5aa",
+      "bytes": 313434,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v036/README.md",
+        "commit": "449f2fe69a7555d8dfdb81700200e0b5b930314f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }

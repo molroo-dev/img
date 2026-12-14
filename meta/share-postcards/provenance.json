@@ -1104,6 +1104,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "singapore.jpg": {
+      "sha256": "356d680c25bb4877153ed0d348b6b862d213c8f23ea0a5405aef9c04a52011e2",
+      "bytes": 275287,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v036/README.md",
+        "commit": "449f2fe69a7555d8dfdb81700200e0b5b930314f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
