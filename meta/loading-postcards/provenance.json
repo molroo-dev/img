@@ -1044,6 +1044,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "nigeria.webp": {
+      "sha256": "65ac9aa2d62a86789710ca3fd91f334fc912287b574e5234acccfbf842abc0f1",
+      "bytes": 318156,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v031/README.md",
+        "commit": "90679bb105fd8489b40ad2e33b2ffec0e13f2e03",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
