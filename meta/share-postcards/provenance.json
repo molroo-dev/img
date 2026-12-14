@@ -1068,6 +1068,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "ghana.jpg": {
+      "sha256": "e69adbdf2a31d6578db88918e619daea8d28f4b9a38c3aee3b931347f72279ff",
+      "bytes": 298841,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v033/README.md",
+        "commit": "27215488a6b86ecfd10b5d83af51e9f60aa17285",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }

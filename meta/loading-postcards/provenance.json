@@ -1068,6 +1068,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "ghana.webp": {
+      "sha256": "2ae3f007f8a324234c3a2ac16c4006d6aa7e203e6290442a3258fda9ef48881f",
+      "bytes": 342390,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v033/README.md",
+        "commit": "27215488a6b86ecfd10b5d83af51e9f60aa17285",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
