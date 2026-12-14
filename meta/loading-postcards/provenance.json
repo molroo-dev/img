@@ -853,6 +853,18 @@
         "prompt": "recipe.json"
       }
     },
+    "tunisia.webp": {
+      "sha256": "6c3e6679c4efeaa0faf2376543647b7c9b5366505f20e997acb364c220cea329",
+      "bytes": 328666,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v022/README.md",
+        "commit": "ea6e2046a0315173d611d4605f7c9013e236c453",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "tuvalu.webp": {
       "sha256": "eacce31c7e0a21eedff287682055ac50b138455129c4350f0c21dfd5cb855a76",
       "bytes": 199324,

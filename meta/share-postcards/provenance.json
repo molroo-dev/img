@@ -853,6 +853,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "tunisia.jpg": {
+      "sha256": "601c389ded23bc4fc87bab7b0d1a3dc4f28aed41b0d9039feeefee129de15367",
+      "bytes": 272336,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v022/README.md",
+        "commit": "ea6e2046a0315173d611d4605f7c9013e236c453",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "tuvalu.jpg": {
       "sha256": "ec2323959aec44fabc87afbf984fb9bac2ea6a0a84bdbe4902407ef3657f5412",
       "bytes": 153226,
