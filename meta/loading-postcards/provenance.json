@@ -85,6 +85,18 @@
         "prompt": "recipe.json"
       }
     },
+    "tanzania.webp": {
+      "sha256": "160b03244864c54d06844907c955d3830224bf033738296c61ae8a104a13bef0",
+      "bytes": 307354,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v029/README.md",
+        "commit": "33db8fa27cd5c0a5b87de5a22cb847b848a2da54",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "battle.webp": {
       "sha256": "a64ac133edf4cf59a094f710e3008a99b62622c675b80cb9b95c48413d99d1fc",
       "bytes": 254650,

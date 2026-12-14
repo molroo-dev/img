@@ -85,6 +85,18 @@
         "prompt": "recipe.json"
       }
     },
+    "tanzania.jpg": {
+      "sha256": "0fc7f634d08455101dbde9c63b90decb84c29c5bb2b10300c0383a3ab9da4867",
+      "bytes": 282023,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v029/README.md",
+        "commit": "33db8fa27cd5c0a5b87de5a22cb847b848a2da54",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "battle.jpg": {
       "sha256": "ffc2a5ab3681d3237252fc69ac53f89353cb9de6eb3962a8fb84c0699ca97d44",
       "bytes": 188551,
