@@ -1092,6 +1092,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "malaysia.jpg": {
+      "sha256": "86c3953ba2667634d4b34d3cf248807e2025ab402f9d8bf74d758de8a8bb79d4",
+      "bytes": 307752,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v035/README.md",
+        "commit": "27c1ef1acb7e31fe3d04ad89d04a3ad055fb4ee8",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }

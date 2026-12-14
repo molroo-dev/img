@@ -1092,6 +1092,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "malaysia.webp": {
+      "sha256": "d2d1f26b6ea93ad5648ce3e778434d7a176d674764b04138d14ee9db3c3827ed",
+      "bytes": 336910,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v035/README.md",
+        "commit": "27c1ef1acb7e31fe3d04ad89d04a3ad055fb4ee8",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
