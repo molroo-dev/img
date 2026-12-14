@@ -1176,6 +1176,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "colombia.jpg": {
+      "sha256": "56b8894558141e565fe27172266055e4df9b4b3a906b5acacb61b95a735395ba",
+      "bytes": 284931,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v042/README.md",
+        "commit": "7f5bbeb75397334128cbc105287df72ba4738b80",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
