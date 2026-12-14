@@ -1032,6 +1032,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
+    },
+    "ethiopia.jpg": {
+      "sha256": "da580cf4285f1c2736e0e5b120fae98c2b2a5c5bb74a1df645c06012bc26969e",
+      "bytes": 293442,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v030/README.md",
+        "commit": "9eba156e6d4e5563f11267f2ce1ae27a6483d3d4",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
