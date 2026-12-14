@@ -613,6 +613,18 @@
         "prompt": "recipe.json"
       }
     },
+    "pakistan.webp": {
+      "sha256": "60abbbbb3ccce47378c54edff6d4f201d535f4a7ba93393b159a13b4b6bfd7e8",
+      "bytes": 305982,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v027/README.md",
+        "commit": "69f033eac92ae0fe4625ee2de0d0f2160a0c0a3d",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "petra.webp": {
       "sha256": "933a4a9380114fd3d33e649ec969312febaffed9391c8a02deb3cc39b749d7e5",
       "bytes": 175588,

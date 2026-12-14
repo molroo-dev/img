@@ -613,6 +613,18 @@
         "prompt": "recipe.json"
       }
     },
+    "pakistan.jpg": {
+      "sha256": "0825ce0a5fb8f70178144df9f1d42fc54f0353adcc2ae182fce9bcb80a6f3469",
+      "bytes": 252707,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v027/README.md",
+        "commit": "69f033eac92ae0fe4625ee2de0d0f2160a0c0a3d",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "petra.jpg": {
       "sha256": "af46d31d6fd18e5401c28bc7d86b925007bfd86b7dcccd44a61506977eb50f43",
       "bytes": 137811,
