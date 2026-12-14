@@ -409,6 +409,18 @@
         "prompt": "recipe.json"
       }
     },
+    "kazakhstan.webp": {
+      "sha256": "dd483464a202a30b2b85ce349a0020f701f5ea602e8cb10c6c7a1f465cd7858e",
+      "bytes": 343110,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v024/README.md",
+        "commit": "b33c8d5e4ae6fe98dda26cfc6d41efe70fa8fb2b",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "machu-picchu.webp": {
       "sha256": "f44ba6d027bbfc2e1b3526c60eb81fa08e5b929a3adb71ce66c007744a5bd014",
       "bytes": 204082,
