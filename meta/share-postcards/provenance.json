@@ -1164,6 +1164,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "chile.jpg": {
+      "sha256": "9e1974805c9e1fec0f3fabefd6f547795880f6e4fb691bef4ce418f24807bf73",
+      "bytes": 288173,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v041/README.md",
+        "commit": "5b08b17095047bbfae98529643e1f01af09ab44f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
