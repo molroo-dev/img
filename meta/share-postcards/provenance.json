@@ -1116,6 +1116,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "cambodia.jpg": {
+      "sha256": "0d4df3937dbb0ce6a2fdf53d88f262ce52fd8918b26fac5f12cfb1d99d11b0d9",
+      "bytes": 260472,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v037/README.md",
+        "commit": "6f0a6ac845acd566c2aea58f957fa102e13524ff",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
