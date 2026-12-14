@@ -28,5 +28,8 @@ VIIRS_CityLights_2012, requested from:
 
 https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi
 
+earth-blue-marble-2048.jpg is earth-blue-marble-4096.jpg resized to 2048x1024
+(Lanczos, JPEG quality 90) for /earth's far globe.
+
 Credit: NASA Global Imagery Browse Services (GIBS), part of NASA's Earth
 Science Data and Information System (ESDIS).
