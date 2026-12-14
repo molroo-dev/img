@@ -1056,6 +1056,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "uae.jpg": {
+      "sha256": "b814957e2c2a2ee3e1535c6159f01a9be7323369cf48a69931be7cce1b225582",
+      "bytes": 265445,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v032/README.md",
+        "commit": "9d23d9e3f17568fd51a79f675ef9bde774381437",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
