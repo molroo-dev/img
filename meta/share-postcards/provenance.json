@@ -493,6 +493,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "mongolia.jpg": {
+      "sha256": "fcb6b527033175ed742af2903cfc00cbc9cf122bff01d65ff978387ad0684b50",
+      "bytes": 203532,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v023/README.md",
+        "commit": "3013bfac5d0e1f7f1780b17f0e056be28c46cff9",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "moon-walk.jpg": {
       "sha256": "5da495fd81816fccfc216c1dc976b627b4ce3dad4df200a5c9183ff8b33827ae",
       "bytes": 117672,
