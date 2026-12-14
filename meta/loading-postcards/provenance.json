@@ -1152,6 +1152,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "cuba.webp": {
+      "sha256": "a23be0d4d045899693ed9ea98961ed7952821eed065a1a21a3eaeebd501e54f4",
+      "bytes": 319218,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v040/README.md",
+        "commit": "c074529f54015bc7aeda330d1b9b0fab7f7e3cb0",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
