@@ -1080,6 +1080,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "srilanka.jpg": {
+      "sha256": "c5bfaf4bce019d526bf231caa5592fc6224f4da9c2f3967ab2e6c355ef821e52",
+      "bytes": 276838,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v034/README.md",
+        "commit": "aaa001f7b35c5aea167aa0878ad575da0a6fd75f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }

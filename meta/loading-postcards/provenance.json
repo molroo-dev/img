@@ -1080,6 +1080,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "srilanka.webp": {
+      "sha256": "85e2f6a4ae7b1df00e7040676af477c69fc96913124ec9b7dce68df8d13e15f9",
+      "bytes": 315702,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v034/README.md",
+        "commit": "aaa001f7b35c5aea167aa0878ad575da0a6fd75f",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
