@@ -913,6 +913,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "uzbekistan.jpg": {
+      "sha256": "c85b44a0ba4469f8e3bdcc7814c8b91387b8fa2fd199eaabd2c4daedc6d4394b",
+      "bytes": 301504,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v025/README.md",
+        "commit": "69215579103bc5ee46696ac7ab5115b7cb81fe67",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "venus-walk.jpg": {
       "sha256": "89264556a9f1bc71117b6e5c6af0c50a0e5ba045742a3a3375a1a7cf201b8f00",
       "bytes": 135521,
