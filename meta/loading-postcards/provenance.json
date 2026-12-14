@@ -1128,6 +1128,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "panama.webp": {
+      "sha256": "db79cbb249c9adaabf00473a927115f504e645b57a1dee111b48c0eb0ed865ba",
+      "bytes": 312356,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v038/README.md",
+        "commit": "d3f5be6442400fa9f94a782a559721db40aba660",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
