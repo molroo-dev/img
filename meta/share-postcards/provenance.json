@@ -1140,6 +1140,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "costarica.jpg": {
+      "sha256": "49720555014004114d545fd251232852ce729486e82a315493ce6093e5d4fb34",
+      "bytes": 292330,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v039/README.md",
+        "commit": "264b3b198ecd893ed0134033935103196353a43a",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
