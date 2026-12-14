@@ -577,6 +577,18 @@
         "prompt": "recipe.json"
       }
     },
+    "poland.webp": {
+      "sha256": "f9f94a7561dae11640378c438cb563fe7307936738708eca0870e1a4a9278fc0",
+      "bytes": 124036,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v020/README.md",
+        "commit": "a6b0567a0ab07d71d385050f43660226c7367599",
+        "tool": "ComfyUI SDXL base 1.0",
+        "prompt": "recipe.json"
+      }
+    },
     "portugal.webp": {
       "sha256": "4b46e4c4d5450812cf331f6f9be1e5f8f1f318db6669ad5088919886457d460a",
       "bytes": 313442,

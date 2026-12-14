@@ -577,6 +577,18 @@
         "prompt": "../v001/recipe.json, ../v002/recipe.json"
       }
     },
+    "poland.jpg": {
+      "sha256": "00d868356227cb2795283b7a412a12ddc45b3d244679a8ba625da7e41e9d87c6",
+      "bytes": 137558,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v020/README.md",
+        "commit": "a6b0567a0ab07d71d385050f43660226c7367599",
+        "tool": "ComfyUI SDXL base 1.0",
+        "prompt": "recipe.json"
+      }
+    },
     "portugal.jpg": {
       "sha256": "0c9f6901f127ec8f2ff92b2174633975e35e3ab0db4f81d9fbb28b15ef5c22f2",
       "bytes": 253345,
