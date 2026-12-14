@@ -1188,6 +1188,18 @@
         "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
+    },
+    "fiji.jpg": {
+      "sha256": "a1f9cd84371619cf48784b04124103de71bc308a4535960d1a10327c663784b7",
+      "bytes": 262143,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v043/README.md",
+        "commit": "be51075c5b70a1ec060c6e663eefbb6708c92c48",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
     }
   }
 }
