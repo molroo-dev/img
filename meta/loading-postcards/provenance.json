@@ -277,6 +277,18 @@
         "prompt": "recipe.json"
       }
     },
+    "finland.webp": {
+      "sha256": "7b03dce6b664d71ff3b737b4cd697868effc44dfd59ddebbfcdaf280545290c7",
+      "bytes": 336380,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/environment/meta-postcards/v021/README.md",
+        "commit": "9e207a671a5041bffa39b68769e3dd3f046bc544",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json"
+      }
+    },
     "firefly.webp": {
       "sha256": "07ec70fec0f664f98436ecb7732b547b9cab2844e1e4e0745ed73e7e9cf95465",
       "bytes": 241432,
@@ -578,14 +590,14 @@
       }
     },
     "poland.webp": {
-      "sha256": "f9f94a7561dae11640378c438cb563fe7307936738708eca0870e1a4a9278fc0",
-      "bytes": 124036,
+      "sha256": "e645fdda350469deebf95c1fcb20e8b0fa28a3ba2d77f5b698b65e2eb0d65872",
+      "bytes": 326500,
       "license": "own",
       "source": {
         "kind": "generated",
-        "record": "assets/png/environment/meta-postcards/v020/README.md",
-        "commit": "a6b0567a0ab07d71d385050f43660226c7367599",
-        "tool": "ComfyUI SDXL base 1.0",
+        "record": "assets/png/environment/meta-postcards/v021/README.md",
+        "commit": "9e207a671a5041bffa39b68769e3dd3f046bc544",
+        "tool": "OpenAI ImageGen",
         "prompt": "recipe.json"
       }
     },
