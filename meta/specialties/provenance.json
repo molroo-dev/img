@@ -1,0 +1,845 @@
+{
+  "version": 1,
+  "files": {
+    "v001/korea.webp": {
+      "sha256": "511de6fc553843afc0b1b1f38f61a8480b3dac96ec260971d309782a8e6f9de6",
+      "bytes": 5914,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-01.png"
+      }
+    },
+    "v001/japan.webp": {
+      "sha256": "abfb31363e360fa158289e8e80c1d6417bb32f38aa283539d5078d8f95794ccc",
+      "bytes": 7778,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-01.png"
+      }
+    },
+    "v001/china.webp": {
+      "sha256": "c7679892827d5b6fce52942318f5bb9d96a0b88794bc7f570d0039a3feae2a7d",
+      "bytes": 8986,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-01.png"
+      }
+    },
+    "v001/india.webp": {
+      "sha256": "d342f6435741ef8046a1fb8d3f9fa530f99df3d2f746fddb2406c5b03ddd676a",
+      "bytes": 12332,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-01.png"
+      }
+    },
+    "v001/nepal.webp": {
+      "sha256": "87d9e1d81e03a943e2a4a1d34cb8e61940cbb334f12c059b68b3eaabf2ada8bc",
+      "bytes": 10364,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-01.png"
+      }
+    },
+    "v001/thailand.webp": {
+      "sha256": "da76da279202c6466c767f3549e794172773a999f97e60bcc2e8e2e0d784ad0b",
+      "bytes": 16766,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-01.png"
+      }
+    },
+    "v001/iceland.webp": {
+      "sha256": "f97b9680d4ff8a2fbbc696099a9099cc06a757b2699294d59f9450f673c67646",
+      "bytes": 5574,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-02.png"
+      }
+    },
+    "v001/netherlands.webp": {
+      "sha256": "245cd6805bd77583ccbe83565daf31449a98b50fa604f2825f37cb7e3b9033c0",
+      "bytes": 10668,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-02.png"
+      }
+    },
+    "v001/czechia.webp": {
+      "sha256": "34a7de93e5b4cafc7d9152d161df12c0b1f51aa74a92150a0136479a5eac4b86",
+      "bytes": 8384,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-02.png"
+      }
+    },
+    "v001/italy.webp": {
+      "sha256": "37b5379e55447c76d49507bc8f371e8d6a5c9076a90cd2d25c82f1e3872d1d9a",
+      "bytes": 12504,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-02.png"
+      }
+    },
+    "v001/greece.webp": {
+      "sha256": "93f0ed7f4adbce6954859c42253a3331559b9eb2137d3982bae610aa0ba9330f",
+      "bytes": 8372,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-02.png"
+      }
+    },
+    "v001/canada.webp": {
+      "sha256": "b1dd887e92cc71c4e06eb026cf52d0efdce690383428f4db499b387538d49c59",
+      "bytes": 11744,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-02.png"
+      }
+    },
+    "v001/egypt.webp": {
+      "sha256": "c9eb5537edff3f5aee17698446a7a22f0630e9111e1c85948e3272fa344dc7e8",
+      "bytes": 12358,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-03.png"
+      }
+    },
+    "v001/morocco.webp": {
+      "sha256": "c28e9f65f13f1f5a11763f24d650a8ce85def5abd748fcaa3a46fe6fe76d1e12",
+      "bytes": 14508,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-03.png"
+      }
+    },
+    "v001/jordan.webp": {
+      "sha256": "fe50c410b8c4dae0f14fc536e8e0db7a2b0739e058c99e52f4692575c64df5d9",
+      "bytes": 11586,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-03.png"
+      }
+    },
+    "v001/turkey.webp": {
+      "sha256": "1fcee9502460f01e2cda565388b79662892ae4b886a83444642ac711771615c3",
+      "bytes": 8472,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-03.png"
+      }
+    },
+    "v001/bolivia.webp": {
+      "sha256": "69fd937088482f4aac20aaed2fe44466a166dfcb1f19c182afd88043e44954ee",
+      "bytes": 5988,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-03.png"
+      }
+    },
+    "v001/peru.webp": {
+      "sha256": "771dee013360bcbeb242007e59af3dc5761f2aa4bb08acf39d5fc12f1ac7cfc4",
+      "bytes": 17696,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-03.png"
+      }
+    },
+    "v001/brazil.webp": {
+      "sha256": "461db925119eaed9fb5e9d958fcfaf50b60d48698536d0451a98a425a205c5ae",
+      "bytes": 14276,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-04.png"
+      }
+    },
+    "v001/kenya.webp": {
+      "sha256": "e70d913a59905eb1f27072a285056e72df7861186137c45945a62e7030209e92",
+      "bytes": 18846,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-04.png"
+      }
+    },
+    "v001/namibia.webp": {
+      "sha256": "db32abdaa8e3ae98d3d10a933d72f6793a241c6a10eed4ffe93ad672eb7a29df",
+      "bytes": 11012,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-04.png"
+      }
+    },
+    "v001/turkmenistan.webp": {
+      "sha256": "b424391ba981230ace4dee13f16dbe9c9b6ebe3e79055de0ff871b8320d06e04",
+      "bytes": 19962,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-04.png"
+      }
+    },
+    "v001/usa.webp": {
+      "sha256": "e997c1e70dac7b31f3ca02cd83ef5b2454f7829496186d666c13dcc860d47a06",
+      "bytes": 12584,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-04.png"
+      }
+    },
+    "v001/vietnam.webp": {
+      "sha256": "df0351e469e418b6385f64ba7c88f8d98d4cbbc9bd6da9c4a5f23ed51310d02e",
+      "bytes": 9534,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-04.png"
+      }
+    },
+    "v001/tuvalu.webp": {
+      "sha256": "687c35a0c89c0080a0642aeffe57b35750de35b934a025007b805c3003a409b5",
+      "bytes": 9042,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-05.png"
+      }
+    },
+    "v001/philippines.webp": {
+      "sha256": "1db0908cf08929d0db28c9a556d937eac51ead531ac040dbe44358fd59049d59",
+      "bytes": 7526,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-05.png"
+      }
+    },
+    "v001/australia.webp": {
+      "sha256": "4ecd7c0abaec8a582782aea61b84b5541badec1b5e6ad5d600b8729c7394e291",
+      "bytes": 9536,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-05.png"
+      }
+    },
+    "v001/maldives.webp": {
+      "sha256": "e90e98ba618d852d56c8b386958b32c51c7a29136dd63d1b413c954d6d3ee17e",
+      "bytes": 9718,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-05.png"
+      }
+    },
+    "v001/uk.webp": {
+      "sha256": "c1aa7ca63839ef44fcd4cdcbebcd00f04367851b182df4834770febdb17a0473",
+      "bytes": 8442,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-05.png"
+      }
+    },
+    "v001/new-zealand.webp": {
+      "sha256": "c45d550ece9442e9f264dac98b9a048387ef0cd2b69d4aae15c005c9a255a9bf",
+      "bytes": 7836,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-05.png"
+      }
+    },
+    "v001/france.webp": {
+      "sha256": "f21dcd56a7fb72fa84bb8f8fdb2f5828e26d6ae579a4c50f8ab5fe3d11f4fdfc",
+      "bytes": 9542,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-06.png"
+      }
+    },
+    "v001/indonesia.webp": {
+      "sha256": "90e5913e37c16daa05acbb2b0a49739dfdaa5c83ccfafc22777ea89d6dedad6c",
+      "bytes": 16094,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-06.png"
+      }
+    },
+    "v001/germany.webp": {
+      "sha256": "0efc63c27414a0f9157d030572ce43230fcda50c23a7df296e63b71f23cd6136",
+      "bytes": 12514,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-06.png"
+      }
+    },
+    "v001/spain.webp": {
+      "sha256": "c7bb3082e51a839ae856608f5cb1a7ca14408aa945bb8cbb52edd5a204dfb291",
+      "bytes": 13600,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-06.png"
+      }
+    },
+    "v001/portugal.webp": {
+      "sha256": "6ea1ed492a1586d0c987e646716343b08fa6d551d0da38c12e0947086f71f816",
+      "bytes": 14828,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-06.png"
+      }
+    },
+    "v001/switzerland.webp": {
+      "sha256": "38af8523e405cc8d323bf0d5c4343ed0040bc0200f5a1280b37682bff2d8f39a",
+      "bytes": 10652,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-06.png"
+      }
+    },
+    "v001/austria.webp": {
+      "sha256": "8f307cf032de6689ccec97b0905ae15e14eb60bfcf6e054831d1bb7e48ba2678",
+      "bytes": 10160,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-07.png"
+      }
+    },
+    "v001/belgium.webp": {
+      "sha256": "258afd873891e603c6795b5d12b36a23db735ba7812b02ce1af487b183611d8d",
+      "bytes": 18792,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-07.png"
+      }
+    },
+    "v001/denmark.webp": {
+      "sha256": "b5c75c243a478b547d6b0c45d3da6a2341e8bcac974ac0760772cbd28db6d760",
+      "bytes": 13940,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-07.png"
+      }
+    },
+    "v001/sweden.webp": {
+      "sha256": "e1d745362a66411fee8a513f5820ee1e9564afeb4209c6ba5ab693b51e354c02",
+      "bytes": 12388,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-07.png"
+      }
+    },
+    "v001/norway.webp": {
+      "sha256": "9bda5f18af84ebf0a6410497fc98f57d0aa042e130cb0792f79cfc6edc00a4bb",
+      "bytes": 13158,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-07.png"
+      }
+    },
+    "v001/saudi.webp": {
+      "sha256": "13291053671fa0c5e8397412f5326650ba41b0ed3752ca303bc33d9f5bdcd54f",
+      "bytes": 12800,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-07.png"
+      }
+    },
+    "v001/mexico.webp": {
+      "sha256": "ee5b0469c8a1980bed4a128db747e90a6407225b4c4fe03f163422461db96242",
+      "bytes": 10568,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-08.png"
+      }
+    },
+    "v001/argentina.webp": {
+      "sha256": "df8390f762622b3d42658b57b16457ac294625d3dd6146acb65a753a7f74ea16",
+      "bytes": 11100,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-08.png"
+      }
+    },
+    "v001/southafrica.webp": {
+      "sha256": "8a418e97ae0c1cb38c581449be87439989b6ea98f3f2ebc6c8f6c957e727406b",
+      "bytes": 21530,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-08.png"
+      }
+    },
+    "v001/russia.webp": {
+      "sha256": "eaa2db652547e0360155d57cb3580cca60f251293dff968e38a62b7dd9cf2e6d",
+      "bytes": 13876,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-08.png"
+      }
+    },
+    "v001/poland.webp": {
+      "sha256": "d0f5b243b35abf14eeaf74ba1755e5d5652a8003a1379dfb5331dfbd8f5b8e24",
+      "bytes": 10564,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-08.png"
+      }
+    },
+    "v001/finland.webp": {
+      "sha256": "f771fbb9b5f1a1a98eacbbf40a1969498ca9f74edf93e400df248a1fd8b3afc0",
+      "bytes": 8084,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-08.png"
+      }
+    },
+    "v001/tunisia.webp": {
+      "sha256": "49d0df8f5895019f29a06c1fbf987f69e1a28d0eb500f12dbec8c3c2272e9c95",
+      "bytes": 14382,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-09.png"
+      }
+    },
+    "v001/mongolia.webp": {
+      "sha256": "c588490d1a220436fd2df7fe63c5062b6799b9af39388719a0008b0583ab54d9",
+      "bytes": 11934,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-09.png"
+      }
+    },
+    "v001/kazakhstan.webp": {
+      "sha256": "34435b5ef9ca91d91ccc04735328dc99695c4721bd83479102610e9783dfcb65",
+      "bytes": 14072,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-09.png"
+      }
+    },
+    "v001/uzbekistan.webp": {
+      "sha256": "db783886ee526f8bf4e8ed88d4f69760587ebc83c25d194977b989b3ca98edc8",
+      "bytes": 15948,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-09.png"
+      }
+    },
+    "v001/iran.webp": {
+      "sha256": "1ea7c5fee64871bd6f9af6fb14c6b7414778bade0beb0b81f9f797198d6a8f97",
+      "bytes": 14488,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-09.png"
+      }
+    },
+    "v001/pakistan.webp": {
+      "sha256": "03aed12c3b45d9a6489b2efd5d38744f8ce83d3bc5922c96b44c0702ab6f8cdc",
+      "bytes": 19070,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-09.png"
+      }
+    },
+    "v001/bangladesh.webp": {
+      "sha256": "68b0915411d078af9a1ada5286af500c0ecd118e6f21d82fcfbcb37497cae05b",
+      "bytes": 15740,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-10.png"
+      }
+    },
+    "v001/tanzania.webp": {
+      "sha256": "4abf71dc5571686137a64cc86ffae1acdd4a6f2e1b4d49224a5eb538f6b6c142",
+      "bytes": 16540,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-10.png"
+      }
+    },
+    "v001/ethiopia.webp": {
+      "sha256": "d79f3f8f1a748c77b721d243d14735ee85e9bc1fee86ca06b7a853d5e6a36f58",
+      "bytes": 10400,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-10.png"
+      }
+    },
+    "v001/nigeria.webp": {
+      "sha256": "4793b9abd083d9f9af824a78d4a86d125a4e0ca8e4d2a0210f1cd68c1c575550",
+      "bytes": 16724,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-10.png"
+      }
+    },
+    "v001/uae.webp": {
+      "sha256": "6d1f057f78b28aeb3e0c0211672046e68cc113f6e94525378cf68f843f35f4f5",
+      "bytes": 7794,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-10.png"
+      }
+    },
+    "v001/ghana.webp": {
+      "sha256": "02efbc9107bbd914fd49b519042f87629b0a46593cc0f0f3e23e380eb6f843b2",
+      "bytes": 22032,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-10.png"
+      }
+    },
+    "v001/srilanka.webp": {
+      "sha256": "b44d68c879ae2584a32d33b06f6f3ac0ff9eb8064f47bf9fc944d920d5ea6fc9",
+      "bytes": 10400,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-11.png"
+      }
+    },
+    "v001/malaysia.webp": {
+      "sha256": "ea8b92cc8570c4245d4e82b44715177dcd16c9c5921447ca1f0f45ae3cf8b2fe",
+      "bytes": 17008,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-11.png"
+      }
+    },
+    "v001/singapore.webp": {
+      "sha256": "4d9958250e0451ed50543061e2b6e61895ab49d9a2e21e6178d26073fc7f71d3",
+      "bytes": 5804,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-11.png"
+      }
+    },
+    "v001/cambodia.webp": {
+      "sha256": "3b783a14159f92a4886254e8b659158d3e1a11ab7654673d7511de56b3e2071d",
+      "bytes": 13846,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-11.png"
+      }
+    },
+    "v001/panama.webp": {
+      "sha256": "697011a7a9a471dfa20ecb445dbe2acea912a931f8cc746f3281e2cd622830f6",
+      "bytes": 16758,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-11.png"
+      }
+    },
+    "v001/costarica.webp": {
+      "sha256": "a216d1815fd309f1b373859f75fbb9aac69a6dd2dbc93f1f9d53cdce529123c3",
+      "bytes": 16926,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-11.png"
+      }
+    },
+    "v001/cuba.webp": {
+      "sha256": "9240fb95e5b9bd5c9e834a908c4ecd65af2d72aad9291c42023db309df4185ed",
+      "bytes": 6750,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-12.png"
+      }
+    },
+    "v001/chile.webp": {
+      "sha256": "3b576834ea7a3226b05ad362dd682b8e94ef3e4997abbd974045e737ee8c00a6",
+      "bytes": 9848,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-12.png"
+      }
+    },
+    "v001/colombia.webp": {
+      "sha256": "6df687cc499ab5db07c89eb10de536f95847367e0f6790f63a792e1f9b331945",
+      "bytes": 21946,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-12.png"
+      }
+    },
+    "v001/fiji.webp": {
+      "sha256": "596e0676ca64469923c8299cf5a3b96962030a3a0a54cbc255cf491300cad64e",
+      "bytes": 15554,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/props/meta-specialties/v001/README.md",
+        "commit": "12688eba2464f74a2ebb7407a9a0cd6adc320664",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheets/sheet-12.png"
+      }
+    }
+  }
+}
