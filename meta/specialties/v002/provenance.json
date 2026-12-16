@@ -1,0 +1,2465 @@
+{
+  "version": 1,
+  "files": {
+    "korea-ginseng.webp": {
+      "sha256": "f17f607786882fdc162172bfd58094889e0e5816255da106ecaa58fa13cb9f6d",
+      "bytes": 14412,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-01.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "korea-najeon.webp": {
+      "sha256": "0aae633b6db742ae733b31ad20ccece1265ff518c1be2b8739cc1a59e8c44c5d",
+      "bytes": 17630,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-01.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "korea-gim.webp": {
+      "sha256": "c7abacb67614453610be815aed10aba52f3914763d4c0f55ae3004970d3d9504",
+      "bytes": 16442,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-01.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "japan-matcha.webp": {
+      "sha256": "b2163e9978196a026f6a4c7a7df940f28d4a55b032df7f12d7cf8dcd4a3adfb5",
+      "bytes": 12704,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-01.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "japan-knife.webp": {
+      "sha256": "a3fcd5cfdf2209a6d62129465d625d80551511f8125be2c24dd5db1d7cf61816",
+      "bytes": 10244,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-01.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "japan-nambu.webp": {
+      "sha256": "ff00e26bc7ed2ade8d4435789fa972e74bab626f0f522421502d85e23621c3b9",
+      "bytes": 11768,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-01.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "china-longjing.webp": {
+      "sha256": "a8755b1f4fe086a3e60f2370d85c66849ead6a070e149658c7eff2a44a438486",
+      "bytes": 10172,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-02.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "china-embroidery.webp": {
+      "sha256": "5a971a9ddc08b9044d889517fcba85f7325e1468a0853f2f16ec58337aeb143d",
+      "bytes": 16150,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-02.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "china-yixing.webp": {
+      "sha256": "940947c2279250eec5e68e51a0f9f1c490e7523ad700b252ed9832aba72045de",
+      "bytes": 6468,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-02.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "india-darjeeling.webp": {
+      "sha256": "eca2c08a89186a21dcd58c06dae5e4ad61c29d1581a325e2294c37568de9c0ce",
+      "bytes": 12250,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-02.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "india-pashmina.webp": {
+      "sha256": "63472f4c1039801e8fa3e9ec4362bdb3660e1924244dbcd74674df78df4e3339",
+      "bytes": 20238,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-02.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "india-sandalwood.webp": {
+      "sha256": "818a817ba01b4b4f8696aff9fd9f817dff85d34f226558977a52d678bb8cf9f7",
+      "bytes": 7060,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-02.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "nepal-ilam.webp": {
+      "sha256": "f524fead49e85283e82bdd8930a03c5a201153dda383d18bce514939d3666721",
+      "bytes": 18338,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-03.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "nepal-bowl.webp": {
+      "sha256": "dc6ade0d2f23ab24578dc61c2e7308277da52edbd1da12e15fed50585a6f7a97",
+      "bytes": 10130,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-03.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "nepal-lokta.webp": {
+      "sha256": "5c8fb6601995044e6d70b8852e1352804b2131dbe6d63ffce2915de50121ab09",
+      "bytes": 9010,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-03.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "thailand-rice.webp": {
+      "sha256": "bd8f55c64c3fe783177779aa4862418ff54d51783594b2fe6c74c7848655cf52",
+      "bytes": 18050,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-03.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "thailand-benjarong.webp": {
+      "sha256": "169275f2653743deda0fd2f4688893c9a5f8dbc16c35056f4115e99470719d4e",
+      "bytes": 17860,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-03.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "thailand-umbrella.webp": {
+      "sha256": "125c888495b429f419aa1bc46677967218651814d09f27b98c1c1592c6b48170",
+      "bytes": 16242,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-03.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "iceland-lopapeysa.webp": {
+      "sha256": "065528c279cba1fa4b0f23e1af15fd4386e36f5d1d4daf458827c5e31329721c",
+      "bytes": 20002,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-04.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "iceland-driedfish.webp": {
+      "sha256": "85f3818f62d44f39076a9652b0d5697571e978e39f062d6fdc8c38f17947f35d",
+      "bytes": 13990,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-04.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "iceland-salt.webp": {
+      "sha256": "4a487a2722888ba10f78114016093cea77ad7cec5d9e3620c0a14bf32e137a87",
+      "bytes": 10384,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-04.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "netherlands-gouda.webp": {
+      "sha256": "e908d546d4c5ed42b6459d3c003cba56eb06746cbe66db1fa5113dbc6b6687cb",
+      "bytes": 7110,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-04.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "netherlands-tulip.webp": {
+      "sha256": "58f6b0cc8e41bfaedb84f7031cb3db782b7a5d234c7a6beb86cfe6a098f1a427",
+      "bytes": 11038,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-04.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "netherlands-stroopwafel.webp": {
+      "sha256": "326ed53f4fa3bde57ff2936482985024aa70cad4bdaa25a80a6b661291bddc20",
+      "bytes": 15724,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-04.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "czechia-garnet.webp": {
+      "sha256": "9429c366474ff683bb9b01b16d76f1f4a707e5436e54c541f72cb16e37ec9faf",
+      "bytes": 15766,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-05.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "czechia-marionette.webp": {
+      "sha256": "01f079a121e557fabcee6dbbe54ce0718f79fc31e0aee0dd7c6a1e0139984897",
+      "bytes": 10368,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-05.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "czechia-wafer.webp": {
+      "sha256": "3bfdca1c8c67d98c84b7c90caad66ba1e2250e12241218afb1bd30350ba17194",
+      "bytes": 11026,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-05.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "italy-parmigiano.webp": {
+      "sha256": "5a5f718a1ff3b214a7c455b3e49d51cc067b6d5c682f570c048edbdafe6b4b5e",
+      "bytes": 13152,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-05.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "italy-balsamic.webp": {
+      "sha256": "dfd0ee2f77a65a210b070f2fed2ab65141ce1c33fd6fbbe8e9d0bb0e4b446ccc",
+      "bytes": 7176,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-05.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "italy-leather.webp": {
+      "sha256": "5190778ddf3713fc0a7a867d2c561d960dc56dd944f0c138c5c9cb60ee7d7d72",
+      "bytes": 14214,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-05.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "greece-olive.webp": {
+      "sha256": "d8e9fec4439c34f8564a84d03107a1c4036404e80f3fcf935608b8dc4909038f",
+      "bytes": 11794,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-06.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "greece-mastic.webp": {
+      "sha256": "b18852faacb989e74d3cbbe46116e3cbe056d102d280af60d640e912c5449aa9",
+      "bytes": 8374,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-06.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "greece-sponge.webp": {
+      "sha256": "c444635033c4cc366641dcb515a5f01f14420cb18bc85717f46c92b666125803",
+      "bytes": 16208,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-06.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "canada-salmon.webp": {
+      "sha256": "201ec4516b879feced17ce3e395e8715583b0403026d3807049630bcdb83cfb7",
+      "bytes": 12854,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-06.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "canada-soapstone.webp": {
+      "sha256": "00da031994558da7924e536335b210175c528a3a3c86f0b6ee7941d606d3c485",
+      "bytes": 11178,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-06.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "canada-cowichan.webp": {
+      "sha256": "5e111a835b7a84ff037a06202d3bb640f51836c880d7f82bd36c5cf0f1edecda",
+      "bytes": 23738,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-06.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "egypt-cotton.webp": {
+      "sha256": "8263bbd649c14eb8f08145caa46379ae20fa858238d00cbf2797325254faac4d",
+      "bytes": 9014,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-07.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "egypt-khayamiya.webp": {
+      "sha256": "07076124af554a6506a9b4df21613ff4f7d5be2baff3fa61d3744c633cbcaaec",
+      "bytes": 20850,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-07.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "egypt-karkade.webp": {
+      "sha256": "fe892ac8c9bcdbaa061ee4cf2e50ae4113568eb6628f7de549bbc776dcfd840d",
+      "bytes": 10734,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-07.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "morocco-argan.webp": {
+      "sha256": "3fbfd82aeead2b77852fa9341f76e8ebf066ec818dc0ba476be6a86014b78e0f",
+      "bytes": 9086,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-07.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "morocco-babouche.webp": {
+      "sha256": "24ead38438317490528b83fb389ba6142d95ecc11c3870642a85199a0b2a097c",
+      "bytes": 9938,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-07.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "morocco-saffron.webp": {
+      "sha256": "e2369637a037784955e4fce55727c05093c8fd4c7daab65e1ed5fb9532ccce45",
+      "bytes": 16870,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-07.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "jordan-mud.webp": {
+      "sha256": "afc608fad848e89bfcebb6da526945e2058a931b95442374a410ebfae55e661d",
+      "bytes": 13234,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-08.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "jordan-sand.webp": {
+      "sha256": "866a44cbd53ed7a67352335f19713ee9181be3332b5f3204192aea93e7e7a2f9",
+      "bytes": 10688,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-08.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "jordan-oil.webp": {
+      "sha256": "00a99d1c70b5da7420200bed707338fd21bf7c82076580be9a3876cad15d107c",
+      "bytes": 9708,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-08.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "turkey-lokum.webp": {
+      "sha256": "bfb32c17686d82891c6c0f3cd307b90c2471094a76fb4323d9f841f918b0b810",
+      "bytes": 14518,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-08.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "turkey-pistachio.webp": {
+      "sha256": "3673ea1f1b522d279db0cdec549d42758cbd0f3bb9137acf05cfebfb276b3add",
+      "bytes": 13914,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-08.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "turkey-tea.webp": {
+      "sha256": "a68a413f2e35b243877e5ce62d1a3218497dc7162193bc504f2365a7441ed784",
+      "bytes": 8120,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-08.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "bolivia-quinoa.webp": {
+      "sha256": "c2e5222cde0ef5d5c76b48853c9eb3e3ea5ba283b068d3e5c14adbc54db65e33",
+      "bytes": 14170,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-09.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "bolivia-alpaca.webp": {
+      "sha256": "dd665b3f90d07befb399119a23ab4a821966b6241809cc01afbc1f665e4e9004",
+      "bytes": 25130,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-09.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "bolivia-charango.webp": {
+      "sha256": "d6d4ee966c26eb8befc8e5e169c008bc389178d1ae125df5bec597be74e458ae",
+      "bytes": 12166,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-09.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "peru-alpaca.webp": {
+      "sha256": "0c21a9f56c9d36083dfeadbc0264cba54953364ac85191dfd8f00268fa6231b7",
+      "bytes": 28832,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-09.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "peru-chulucanas.webp": {
+      "sha256": "9ccc8e8e4c92c7750e6456953285d852e3d9eee4f7d53eb08afaec1ceb70373b",
+      "bytes": 7644,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-09.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "peru-maca.webp": {
+      "sha256": "8e7337a75c8ae72e9a65a1e441fc86a9883b61bd66dfc7dfbdf92db805b10a4d",
+      "bytes": 11442,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-09.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "brazil-nut.webp": {
+      "sha256": "53da9420c6a48eccee1cc68feaee608f7a0faea195a7c5205614d922026b0a27",
+      "bytes": 13888,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-10.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "brazil-acai.webp": {
+      "sha256": "08cea7d40d409375903d84332965503636494e216294f6239a6ffaac48450446",
+      "bytes": 11218,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-10.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "brazil-goldengrass.webp": {
+      "sha256": "ae821ec703cbab2290686e4337308b906190b50573af03640d7fe3d87592271d",
+      "bytes": 20542,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-10.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "kenya-tea.webp": {
+      "sha256": "9fd68c4f456f3c871626c59991a9e9495c0f58def079cce168d53cc87d347214",
+      "bytes": 9904,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-10.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "kenya-soapstone.webp": {
+      "sha256": "61f2cdf61ea2c753cd001e837befa5470fee1edabd795b9e418d803326f0ec53",
+      "bytes": 6788,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-10.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "kenya-kiondo.webp": {
+      "sha256": "e59d138aadcdd9870e8c0966dc1059148bef08e139b8b567b479ee51f92e1309",
+      "bytes": 21482,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-10.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "namibia-devilsclaw.webp": {
+      "sha256": "19ffe621990a097b538f01a0678bb289def5f9d72e6848f3abfd7441f7e97595",
+      "bytes": 12306,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-11.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "namibia-makalani.webp": {
+      "sha256": "4af02caaede186dd5139a8a5cfe2ea168af5904c6f28f89c58472fb549a71200",
+      "bytes": 8890,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-11.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "namibia-karakul.webp": {
+      "sha256": "90014795e0fd73641b05e25c32930ce9fb6d2d5a0f2bc31946764fe09ca95e84",
+      "bytes": 14406,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-11.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "turkmenistan-keteni.webp": {
+      "sha256": "67eeb8daf8c2e284e15e07d76550e0428ed0ae4782c244cc0de7b502c190ee56",
+      "bytes": 18172,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-11.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "turkmenistan-telpek.webp": {
+      "sha256": "eb90849946817aa38b8bf8c75082363732542e41a5316620ab5b039d1bcaad91",
+      "bytes": 9664,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-11.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "usa-jeans.webp": {
+      "sha256": "3dfe1eca27393a88b38a93f26017d3e17cf9d595201b81ece0be5b57c4d8439e",
+      "bytes": 18206,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-11.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "usa-almond.webp": {
+      "sha256": "2474180643bb8d7f29b24089a68a9de734b3c8c89194cc3f7aa400880ba2ab74",
+      "bytes": 12114,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-12.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "usa-navajo.webp": {
+      "sha256": "d307146de23264e917eab7d131a7ab82ecdbef0a0419cdab8c422df373226369",
+      "bytes": 7574,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-12.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "vietnam-coffee.webp": {
+      "sha256": "2cd026336fc51595f3c7b47cef51fa875d239545eb5e03717cf69a6f8b4958c9",
+      "bytes": 11150,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-12.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "vietnam-nonla.webp": {
+      "sha256": "fbd7c68ee553591dd0b2e1d314794a7ab2149911f450b8ac608d1321cb1e9a44",
+      "bytes": 7316,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-12.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "vietnam-nuocmam.webp": {
+      "sha256": "17c020555fea7e1a04bcc1d6c00e8ba097b6aa30edd3d030f55d4d9f7ca04a2a",
+      "bytes": 3788,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-12.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tuvalu-stamp.webp": {
+      "sha256": "22fb003abe7c7ea33dd92e2096b6264bc3cc92db0b7016e681261cefe7f4cd4d",
+      "bytes": 13064,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-12.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tuvalu-shell.webp": {
+      "sha256": "d3e9a1f7d4518ecba959d2522df9e0abce9caffd49f6298d09af0f5a8fdd226c",
+      "bytes": 6566,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-13.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tuvalu-copra.webp": {
+      "sha256": "2a01169065058b5c84049ae527907b24dab3c566b61a65ca3d34ac342fb3ae33",
+      "bytes": 10976,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-13.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "philippines-mango.webp": {
+      "sha256": "634cf50555207621ae99d849b4108074c511f894f56721778fdae795b06596b8",
+      "bytes": 12448,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-13.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "philippines-pina.webp": {
+      "sha256": "dd56aa79d4478ce12a2635be9fe515d1dc65134252afc6eaf0cb0697f0913a96",
+      "bytes": 10918,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-13.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "philippines-abaca.webp": {
+      "sha256": "8b02fcb1207afc3b3085696df4caa4469cd6a2f38eb9b5ee1b6130b7050219d8",
+      "bytes": 17150,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-13.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "australia-macadamia.webp": {
+      "sha256": "f4c178b508ef7c593800e3890194d900c7d237bc72e09fffed6a9c720a271b6e",
+      "bytes": 8790,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-13.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "australia-boots.webp": {
+      "sha256": "7e4e28df28df040200e241e853c1686529ae993f332f21238230d32a4985d94d",
+      "bytes": 12474,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-14.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "australia-eucalyptus.webp": {
+      "sha256": "ce22326bca308c973b6dac8b01e459c01b631dff243824bb506c353692cced6c",
+      "bytes": 8232,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-14.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "maldives-lacquer.webp": {
+      "sha256": "dd7a97a0a6c1d92c4a5f63af419dac28a1914856cbe4881a32c084f8e5edb4fa",
+      "bytes": 7546,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-14.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "maldives-tuna.webp": {
+      "sha256": "d5f937135c64e1a353e6873997b47ac5328bb2e8bbff02e3f6b74142fbcc747f",
+      "bytes": 15514,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-14.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "maldives-mat.webp": {
+      "sha256": "4386d4f96440187548cf94dc9b992d3324a0d6a7c765fa4f79411590175c22c2",
+      "bytes": 17816,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-14.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uk-tweed.webp": {
+      "sha256": "bb4f2d1115e124cb24e7c4eb2364286e146a6ef4c782d5fe94cb405111282b9a",
+      "bytes": 22088,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-14.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uk-stilton.webp": {
+      "sha256": "2d2d4cac6cbc66ef84866edf2e1d301fad719a9a01a94b88ad5f9851e5cbf8d4",
+      "bytes": 11736,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-15.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uk-silver.webp": {
+      "sha256": "62dcd5da7c915693ab94c587034dd1733a7ba6382c424a94fe39ed4fb072d226",
+      "bytes": 11746,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-15.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "new-zealand-manuka.webp": {
+      "sha256": "4805616314f664f2cbd5484e39f97e1080355a6af826038f5073017e8e07d0f9",
+      "bytes": 9302,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-15.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "new-zealand-merino.webp": {
+      "sha256": "b4d36787f43cbb606d121fa8c3ff5ff3c3771c1efde1b65a58f147b1b0c27172",
+      "bytes": 7472,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-15.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "new-zealand-kiwi.webp": {
+      "sha256": "9324cf94c69dc3948b239ede1fde62fbb1ff44f8ca63a708d8f3df62e804e306",
+      "bytes": 15942,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-15.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "france-salt.webp": {
+      "sha256": "d2b598e6636319fdae15def9471a58503975ad9ba01624ebb9e58ac8077e25cc",
+      "bytes": 8708,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-15.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "france-limoges.webp": {
+      "sha256": "ac090e0a0392d5785584d0f9762c85f008f5b48f624b44d2c39decd349bbae4c",
+      "bytes": 13770,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-16.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "france-soap.webp": {
+      "sha256": "4cd685b4d2c03c1e53d5812ee4ab92d68ff1d6331c2342c8621af36289684c40",
+      "bytes": 8844,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-16.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "indonesia-toraja.webp": {
+      "sha256": "217b17d55d4701562528ea92b87dc2e5b688e7345056f37314c20604ae60d566",
+      "bytes": 18294,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-16.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "indonesia-nutmeg.webp": {
+      "sha256": "a98fee4d53e73facb5e8fec57308a2c9d563223073d2d88d4a2e8ad68c82997e",
+      "bytes": 15072,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-16.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "indonesia-wayang.webp": {
+      "sha256": "df3de4d29398b23a107ea947b911ad6c4fabbe580e747369b1c72bd8d4ba5af1",
+      "bytes": 15748,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-16.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "germany-cuckoo.webp": {
+      "sha256": "07f01ff94c8a0bc6e2a881d06036dbee10624d51f681cbfbaccaae73452eb4dd",
+      "bytes": 11834,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-16.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "germany-solingen.webp": {
+      "sha256": "d3ede76a40464e55fc4a95f253238659b3b82240ee9b561f75474720d478e418",
+      "bytes": 8316,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-17.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "germany-lebkuchen.webp": {
+      "sha256": "0569624541f2fb88a5bb928692adb22fea8b3bea47a2c95bdd3874b35b4efcb6",
+      "bytes": 8898,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-17.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "spain-jamon.webp": {
+      "sha256": "4bcbc64e5fe1cac9180f26b1f516d6ec248c28914d70e2e8342d03b092b27dca",
+      "bytes": 15124,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-17.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "spain-oil.webp": {
+      "sha256": "cb5391827d470338d98cec1ed1b1dde1a493f018fdce730aada9d809445bad8f",
+      "bytes": 5048,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-17.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "spain-damascene.webp": {
+      "sha256": "35b3d4c5d685b1114dd6033fed698f35e43ea62eb73b786e695b8f6d328e30dd",
+      "bytes": 18068,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-17.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "portugal-cork.webp": {
+      "sha256": "b2cba6a3e12e6ee399bb67140e71ab9b6d33edaad5a88be183d080dd2342f168",
+      "bytes": 13214,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-17.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "portugal-sardine.webp": {
+      "sha256": "16dcbaebe5d09a854f3b5de99ef8cdcbcf08c4f6c433cf3200dbc64010f33ed8",
+      "bytes": 11862,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-18.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "portugal-rooster.webp": {
+      "sha256": "06f3a59396fa065690822eef1f2ab701476fcd6af50e193cac4c56a994804fa6",
+      "bytes": 10968,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-18.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "switzerland-gruyere.webp": {
+      "sha256": "8ec0f4d4e887a7d567250993ae8daaa68c65459ceb99744a0af71333bc7f92aa",
+      "bytes": 6618,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-18.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "switzerland-chocolate.webp": {
+      "sha256": "9616ec5f1427d1ede0e7b2165b1e5bdd9e96b4b3d70e7128ad0aa6d0e30347ef",
+      "bytes": 7624,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-18.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "switzerland-knife.webp": {
+      "sha256": "f91109962180466fc921c4253d48c09b76212d17a3747feebf1875e96d2074d1",
+      "bytes": 7000,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-18.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "austria-pumpkin.webp": {
+      "sha256": "ed068ff2efb6d7ff6fcb359b759564aa563c01075786bec358bf79ccb8c0f9c7",
+      "bytes": 5440,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-18.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "austria-loden.webp": {
+      "sha256": "4ed755aa964ebdc30e09a9364f1d77b843f3195c1629a9fcd1f2e86a03aa5156",
+      "bytes": 8874,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-19.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "austria-snowglobe.webp": {
+      "sha256": "3b264626b604109732e53c026bcfa3d170ac55283ee1e3944d6fbfee5f57fc44",
+      "bytes": 10424,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-19.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "belgium-praline.webp": {
+      "sha256": "284dda6739d4edc4fa890a0ef86a296ae135304294e6a222f98eed458833ed75",
+      "bytes": 7782,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-19.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "belgium-speculoos.webp": {
+      "sha256": "a81e9c45ec3130f4db8131d8d57a6eb2d8c5c680c8b6d2799d0b1e7ec44ff5a3",
+      "bytes": 13452,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-19.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "belgium-tapestry.webp": {
+      "sha256": "7175c26941b9d07780aa1b5b4e0e26df2919166b2123ba652e60b477c5963a57",
+      "bytes": 19414,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-19.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "denmark-cookie.webp": {
+      "sha256": "b7c739a1004e1b9252c7683a268be83e95c1fab34be599f10e8d2f4e0b47bcc5",
+      "bytes": 14846,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-19.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "denmark-porcelain.webp": {
+      "sha256": "a1bf69ba99909728decadde993e1e1af1b7f052e5ec0b67bcc4e0168e019895e",
+      "bytes": 8776,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-20.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "sweden-dala.webp": {
+      "sha256": "db45a756602c07b62cf412818822b1189d90986a195f90d7b3ee52eb6e6e5220",
+      "bytes": 8946,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-20.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "sweden-glass.webp": {
+      "sha256": "3ea41f8a1de25140971384d9244210cb03c2e69db858f69575672eac22d82806",
+      "bytes": 10072,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-20.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "sweden-polkagris.webp": {
+      "sha256": "ffaf327cbbd88d83df3756bedab48ac88aebbbb8d2c13a0bad5dc0ab90047de5",
+      "bytes": 7968,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-20.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "norway-salmon.webp": {
+      "sha256": "998a696a8c2998e5a41a9d127208ecd58f0bc587c4379da3ea113671cd55e585",
+      "bytes": 9456,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-20.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "norway-brunost.webp": {
+      "sha256": "fcc6d10272ed18a8e94c769076e0b3afee1c7e3813b03ab4d2cb1f7342a73e8f",
+      "bytes": 4648,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-20.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "norway-mittens.webp": {
+      "sha256": "8d6b7b64a845723b9d2c517b75fd38b2c458e51755b2a6cbb87992be0203a63b",
+      "bytes": 16614,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-21.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "saudi-rose.webp": {
+      "sha256": "7892487d718d71d3528eb2d349ce325107fab80d10aa31e0ef16738691e505b0",
+      "bytes": 8428,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-21.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "saudi-coffee.webp": {
+      "sha256": "0686fbe7524127fde2a77eb195dc2c7af45e2a5d1f86bffba39026fcebe9bff1",
+      "bytes": 14272,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-21.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "saudi-sadu.webp": {
+      "sha256": "31f59e064004c4ee5b67f9dd9861c1621e28ffb13d73b83f6c1df5740c3434b8",
+      "bytes": 18178,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-21.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "mexico-vanilla.webp": {
+      "sha256": "f51421ce00424ddeec2d258d1cd395fc9a92216d1060b33cf9e373c1615636a0",
+      "bytes": 13244,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-21.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "mexico-talavera.webp": {
+      "sha256": "16ba390e6d8c122d0ef3786e1df6e8332f4a047a3f7f7817693b36cde0c678e8",
+      "bytes": 16616,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-21.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "mexico-alebrije.webp": {
+      "sha256": "aa05ec174c934b6741fa5441440b44aabbf20e592af7538e5d238d63f3d1279e",
+      "bytes": 16318,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-22.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "argentina-dulce.webp": {
+      "sha256": "f15a090410dfb7012ef562dd2fe614220026da874c1c4f72c22d896bbdd1ab20",
+      "bytes": 8052,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-22.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "argentina-leather.webp": {
+      "sha256": "d9405955dd026de3fc2561516c63e8010a05edd8e5fc3e65341a8c5aacfb1a38",
+      "bytes": 11644,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-22.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "argentina-rhodochrosite.webp": {
+      "sha256": "cd85742dbb9212e618282c97eeb88a4aa859af01b352e6ce1eef281f80d1d770",
+      "bytes": 12694,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-22.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "southafrica-rooibos.webp": {
+      "sha256": "ff5c0fead535e7cd0e758d4f7dccfb88a134ec328d7c1e8cb14fe5d3da2d5270",
+      "bytes": 12812,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-22.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "southafrica-basket.webp": {
+      "sha256": "89901c423f973d535956cb143a4c09066931a291201d025df3175bdfeb100877",
+      "bytes": 18296,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-22.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "southafrica-ostrich.webp": {
+      "sha256": "c0c6e9c0286616381807ad209ebf4d2048fd67b3d0fde1bbca10ced5b063012c",
+      "bytes": 12280,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-23.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "russia-gzhel.webp": {
+      "sha256": "f1d10a2b024d20363dfe9320a853d207bf75cffcede0295e1ca395d96c76f708",
+      "bytes": 11966,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-23.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "russia-shawl.webp": {
+      "sha256": "e8a3640f77eb64ba0d109cd9c1b5234641c827f4a7038f29343731403325e6b7",
+      "bytes": 13706,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-23.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "russia-samovar.webp": {
+      "sha256": "76cfd46b8efaaa8060f651f04859be8b9873de56a64391e776eee84efae3458d",
+      "bytes": 12238,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-23.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "poland-amber.webp": {
+      "sha256": "f9189d0c82271c59fd64f8e5f472c0b9d11e2991313924a4158aa1d172514975",
+      "bytes": 10540,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-23.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "poland-gingerbread.webp": {
+      "sha256": "2ea91762bc6f607b43aa83d20e0f2b18a9845052f3ac85d5109953686edc691d",
+      "bytes": 13318,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-23.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "poland-ornament.webp": {
+      "sha256": "da7748d4d4870ace1e4086b26a127a762a10d3427b26d317d6ae965c41b186ec",
+      "bytes": 13896,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-24.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "finland-puukko.webp": {
+      "sha256": "f6bdc4901d2ba3949e2e6e9632868a8d0484d01e1a7e02f18ea5394a2ae0ba99",
+      "bytes": 6976,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-24.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "finland-ryijy.webp": {
+      "sha256": "6fb08d8c2b953a7730cff48a980bc28360cb4e5cbe4d2f2852c1cb44a700aa3f",
+      "bytes": 18782,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-24.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "finland-cloudberry.webp": {
+      "sha256": "564af11789bfd0f1ab6e0d9c06f1f31b67c7c86c3d2a6c0a752e4cc0bd14f56c",
+      "bytes": 12796,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-24.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tunisia-dates.webp": {
+      "sha256": "4e153d5ec4eab65e535595c3a610a48565ee7ef2c90e6289f67d373316a10f5c",
+      "bytes": 12288,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-24.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tunisia-nabeul.webp": {
+      "sha256": "a02d991479d000b657f60780bf0627d038b7768a443601f69da5a75931a31758",
+      "bytes": 18174,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-24.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tunisia-kairouan.webp": {
+      "sha256": "6818e07a4414aa74730952ffb05d0ecb019200eaea3a220cf0335036496d9d78",
+      "bytes": 15088,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-25.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "mongolia-fiddle.webp": {
+      "sha256": "974ea467bcc57aedfbdea647f47841e8d98300551b61a9936e31fcc2d47f0d01",
+      "bytes": 8148,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-25.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "mongolia-aaruul.webp": {
+      "sha256": "e33e61f9600411da4bc561b3b4c0ceab56b81fcf2a5ed3e9a00e41d79990a593",
+      "bytes": 8450,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-25.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "mongolia-slippers.webp": {
+      "sha256": "822be135d0aab0c2ee5090f712a6a7c17b161ec85ad76f358e86e1644bfa2fc9",
+      "bytes": 11608,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-25.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "kazakhstan-dombra.webp": {
+      "sha256": "c7da60ef8c525d9c7b39ad9df22d9a25089572d0fe9770273552903165b981e8",
+      "bytes": 6950,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-25.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "kazakhstan-qurt.webp": {
+      "sha256": "731438376a9eccf189be42b96d6ed5c4598a17cd1e8cbb095e48409147db30d2",
+      "bytes": 8614,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-25.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "kazakhstan-apple.webp": {
+      "sha256": "887fe7239e54da2199e212db1e14114c80b35d92ad0eb9af6103ca58624beaa2",
+      "bytes": 10402,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-26.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uzbekistan-ikat.webp": {
+      "sha256": "c06cc899c87dda1795e0d26c85d7edad04868a04a9a64f9bf990f762272ac388",
+      "bytes": 16768,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-26.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uzbekistan-suzani.webp": {
+      "sha256": "d164ff6898dccfec4b65155f3b34ec02b591b312c270653b94eecb6d0e79c25c",
+      "bytes": 20666,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-26.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uzbekistan-paper.webp": {
+      "sha256": "2150e8543192721df8d76434246bdb924a58fa95637c225f53b491fd3155d867",
+      "bytes": 10510,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-26.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "iran-carpet.webp": {
+      "sha256": "1d7367a698502225859799af6b3db33a7c56d97ad0b043a4360d391b5f2be3fe",
+      "bytes": 26544,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-26.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "iran-pistachio.webp": {
+      "sha256": "b299dbb366e5c046e78f45180cb224e3e5eb8b9f61161ddfc26e16365500a9eb",
+      "bytes": 8232,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-26.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "iran-minakari.webp": {
+      "sha256": "690b5e0d099da6fc56079f193211dd66885b25ba03bba751e056c6390d1d1e1a",
+      "bytes": 19792,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-27.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "pakistan-salt.webp": {
+      "sha256": "77881788304f6d7ff247f0c57ff8251b546c45a90564f565a03cdf61785a2c30",
+      "bytes": 7654,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-27.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "pakistan-football.webp": {
+      "sha256": "4ca47467957f40da33f7ee05f82d318b38ed66630ab008027a75896bca4916f9",
+      "bytes": 5246,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-27.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "pakistan-ajrak.webp": {
+      "sha256": "9c6cd5ff03744d7794adb450f8a19b43a5142bae4f428a6e8c5894e06f7aacdf",
+      "bytes": 19690,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-27.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "bangladesh-jute.webp": {
+      "sha256": "fd3d2b95b1f00d0769e6462f1a47eac484e7e1d0cad73cecd7f5697a88c871e2",
+      "bytes": 14598,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-27.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "bangladesh-nakshi.webp": {
+      "sha256": "cbd76f0d92ee0096b8c4b470ab4fc97619b38b1c8354303d35ff6bd38ff2d8de",
+      "bytes": 19212,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-27.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "bangladesh-silk.webp": {
+      "sha256": "17e3bb2766c919b9f1066390236c273d5cf944cc39044ec5c9fe5212897504a1",
+      "bytes": 17104,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-28.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tanzania-tanzanite.webp": {
+      "sha256": "b6b02822771f93f08fdc081c6c535af3ffb582f19e0a7995b70c700006db445e",
+      "bytes": 8748,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-28.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tanzania-clove.webp": {
+      "sha256": "e81742fa543a9b994571078690914b28aae650a60bc2d2f5730da6aded6bbc87",
+      "bytes": 14352,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-28.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "tanzania-makonde.webp": {
+      "sha256": "7dc717b20f7b2d2f375c306ee5a69faad748b591d05ed6b8cc7b151a81499029",
+      "bytes": 7046,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-28.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "ethiopia-berbere.webp": {
+      "sha256": "c404f7e7a0cbf7b08b05c717fe27dbf892bc97e2d28944d0f5e17b51f7078a69",
+      "bytes": 13114,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-28.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "ethiopia-jebena.webp": {
+      "sha256": "1ea9d592199fd47f93676eece2655569e41daa18b5fbe321e7cb9d973bfa6ab7",
+      "bytes": 8288,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-28.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "ethiopia-netela.webp": {
+      "sha256": "81e8ecca2c077b39140cc43ead3462fc5f653d7546959e6948185066b1088c97",
+      "bytes": 14310,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-29.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "nigeria-bronze.webp": {
+      "sha256": "aeb1746cba7ba755842be523d0141147e90b40d5cad12055deb73a940c016b1f",
+      "bytes": 11490,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-29.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "nigeria-drum.webp": {
+      "sha256": "ee3feadca3c65587da34c68dee0a08427dcfb16c1be97b8d7074c0b6142e7930",
+      "bytes": 10310,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-29.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "nigeria-shea.webp": {
+      "sha256": "79f9e7ad361d959e14850365fd784a24c0bf2bfabb6f0226e98e6912689fc5b8",
+      "bytes": 9316,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-29.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uae-pearl.webp": {
+      "sha256": "300e5a5c70de5294f787b3a9b30fa09541b9fdc5feea25f4292f59adfb272edc",
+      "bytes": 7078,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-29.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uae-bakhoor.webp": {
+      "sha256": "1b1d31163a642276ebb80ab5488774b63ec2b5f170f797d801bb84f0e454d8db",
+      "bytes": 14442,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-29.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "uae-camel.webp": {
+      "sha256": "3ac097cce764413a104b48b7dc92cc8ab07fdb77ed587b48d863f4154ff26cc0",
+      "bytes": 6100,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-30.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "ghana-cacao.webp": {
+      "sha256": "20c93869cee9e440736b48cffa3f726eb67f5d171e890a0e4422b438dfd3db21",
+      "bytes": 15198,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-30.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "ghana-krobo.webp": {
+      "sha256": "f3a7f7f43ee9b7310d0b392a62c32a8fc9b05551c958ec8cde9beb3513691181",
+      "bytes": 10726,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-30.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "ghana-bolga.webp": {
+      "sha256": "359bcb7eac3a1c2ffa1e5a4046dbe0e61ac55c42e16b2debaf972e2332f86676",
+      "bytes": 18340,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-30.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "srilanka-cinnamon.webp": {
+      "sha256": "891ed80749ec0a8e6181175538ed7d1e61d33e954867bbb15ca097d350fbe58d",
+      "bytes": 11206,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-30.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "srilanka-sapphire.webp": {
+      "sha256": "e8f40f9965d65b2cadad79e95f7386f407d590a10f8967905e719bc63a5352e2",
+      "bytes": 9682,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-30.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "srilanka-mask.webp": {
+      "sha256": "ea867eacc38eb233eb5edf6e87b2f95399fb6b684b19583d7cb10b0ae85d8fb6",
+      "bytes": 18612,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-31.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "malaysia-pewter.webp": {
+      "sha256": "21d00358c110294b98419715401eac4add1c66a291e8a3210c54a65d81df68cb",
+      "bytes": 12572,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-31.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "malaysia-pepper.webp": {
+      "sha256": "4f7340d03addac4842626fe6710dfe79fe24ee7b5a17ac7c13375ae8b0f28783",
+      "bytes": 11374,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-31.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "malaysia-songket.webp": {
+      "sha256": "9d4ca6f4f0ed408f0ccdfeebda1e37a34f0424fcff42584b58feb19cdb69e4f0",
+      "bytes": 22286,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-31.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "singapore-bakkwa.webp": {
+      "sha256": "147936ef320779d01abd88247d92fe247a819734a4b38ee4a028183b732889ef",
+      "bytes": 15740,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-31.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "singapore-tile.webp": {
+      "sha256": "5e8b8e3b91fdd616c8b28a012c68cf0f407256006b96b0d86d1ecaabbc21fbd8",
+      "bytes": 17836,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-31.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "cambodia-krama.webp": {
+      "sha256": "c4a8c450eb7079328dd29a26031f61d8af1c32037f02588dee2e47e510ad6f23",
+      "bytes": 19440,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-32.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "cambodia-palmsugar.webp": {
+      "sha256": "df6c1fe18f3d0f3fbd8afa7b6bbbf352b72c1c6b7aeac0a027a528301245cb9b",
+      "bytes": 14148,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-32.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "cambodia-silk.webp": {
+      "sha256": "49e3a9e0823eaa3b4a4bd51612dc159adaacc4de3155c021b00b09187f4977c8",
+      "bytes": 14632,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-32.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "panama-geisha.webp": {
+      "sha256": "d47bba306cf4dbc884c93c8615fa91c235503728c8cf2a374662b9f8d3d0285c",
+      "bytes": 12008,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-32.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "panama-pintao.webp": {
+      "sha256": "e01c0aa89b58daa2ea57473ee0ea536b968b66b815d1e98fbff3c2d72c5e4175",
+      "bytes": 19212,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-32.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "panama-tagua.webp": {
+      "sha256": "b6c7276fe5755ec73b0cb8ca60e8fb680510d5aa7edf2ed7fbc1cfed6dda384b",
+      "bytes": 8426,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-32.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "costarica-tarrazu.webp": {
+      "sha256": "7cf4baa365e003f8349f2691355a3927a4d4b4bb7ffa3fbaca2b0d6df05de4df",
+      "bytes": 16312,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-33.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "costarica-boruca.webp": {
+      "sha256": "176b8beb67a84200c467bbdb9380df5e965dc796fefeb3cbd2d0da77285a0a45",
+      "bytes": 13916,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-33.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "costarica-guaitil.webp": {
+      "sha256": "eeaec69a196b4bb8d195156b84ef389ce86bb637a09395fb9059e1aac1954c43",
+      "bytes": 10666,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-33.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "cuba-bongo.webp": {
+      "sha256": "c99c06d55212841b71efdf8081bb31299b0c5fe84112827d542946b9720bba4a",
+      "bytes": 8718,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-33.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "cuba-cacao.webp": {
+      "sha256": "c2c88a22bc42c5e9dfb905505d067e1a9b35d0d37154e4cb7fd7fe47184142db",
+      "bytes": 11740,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-33.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "chile-copper.webp": {
+      "sha256": "c196be0f31e121b9a38c9d537194f4ff3c25ea229c047202605dddc8eb27489a",
+      "bytes": 9266,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-33.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "chile-pomaire.webp": {
+      "sha256": "27a95b2f9cf8b1bc0c6309884a84b752a0b45f7c254140e459c5a8f7e2f9a094",
+      "bytes": 5762,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-34.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "colombia-emerald.webp": {
+      "sha256": "3b9ebc9a1c3d6bc72cc5fe1a843019aa6ce7538be2e2f11619b766f13796e01a",
+      "bytes": 8458,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-34.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "colombia-coffee.webp": {
+      "sha256": "94720a57ff9f4ca6023660ac951c9c085ac8582c1b3bf4cd56a15f1684b8f41d",
+      "bytes": 12586,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-34.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "colombia-vueltiao.webp": {
+      "sha256": "71db02beaf853718c415c9284144bd20354fc65c4f0c15e8b0bcff4874cf0977",
+      "bytes": 16220,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-34.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "fiji-pearl.webp": {
+      "sha256": "45148fddd537edd648b9d097d650055063950a1c37e07376e7a8039957267322",
+      "bytes": 8486,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-34.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "fiji-tanoa.webp": {
+      "sha256": "2d2638931f59fad4f60e85dbf1db07fbf5b9567a1cff00dff2d4461e8529cfb8",
+      "bytes": 8782,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-34.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    },
+    "fiji-coconut.webp": {
+      "sha256": "ba4b5465908c17a0ae1844a130abcb2da304ec1ce4c2241a41250eea1d26267c",
+      "bytes": 7888,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/696f02f549588d17442a235db3c8e34f37b04e87/assets/png/props/meta-specialties/v002/README.md",
+        "tool": "OpenAI ImageGen",
+        "prompt": "recipe.json · sheet-35.png",
+        "commit": "696f02f549588d17442a235db3c8e34f37b04e87"
+      }
+    }
+  }
+}
