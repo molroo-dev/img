@@ -1,0 +1,85 @@
+{
+  "source": "glb/f27bed88751dc0293f8d6963d342c0a54977bcad/molroo/armor/light-gear/v003",
+  "files": [
+    {
+      "file": "squirrel/helmet.png",
+      "sha256": "62c4dc24a67920b58e5935ec3ecf0e8c77e0c3fb5163f702f763eb8283046512"
+    },
+    {
+      "file": "squirrel/armor.png",
+      "sha256": "10c26d8fdc2036afee47b93fa357552811f6d244001cf61dc2d1ed9c0461c860"
+    },
+    {
+      "file": "squirrel/gloves.png",
+      "sha256": "8f7c791db73576818667658255c477dcce2d0d911460d55d3a02410c1d8622af"
+    },
+    {
+      "file": "squirrel/pants.png",
+      "sha256": "2a98b53962a43e3433a6a19c78951cda8900d9d79e07aeb5ebf02fae20a312bc"
+    },
+    {
+      "file": "squirrel/boots.png",
+      "sha256": "4044a1bc684784a4f924e67c06f1b570c3acc4a1a9e0baaa917f09e1cab2ae4e"
+    },
+    {
+      "file": "cat/helmet.png",
+      "sha256": "d585e4711c53a45c7799e9a0bcb4ee9127635a001665e68e8b28d9c7a1231f46"
+    },
+    {
+      "file": "cat/armor.png",
+      "sha256": "e89f10009d2f96151106e62e13e99657f391ca4b4b8294c087686f6689827c32"
+    },
+    {
+      "file": "cat/gloves.png",
+      "sha256": "3564dcd885005eb53b4724acd860e8a0bd92845ae113c8b20c73363745a83e82"
+    },
+    {
+      "file": "cat/pants.png",
+      "sha256": "7ad5552997746ab655a61ef8c1641b7b94e627a182bb976eb56db24d995ced9e"
+    },
+    {
+      "file": "cat/boots.png",
+      "sha256": "c143a946faa464c62b6ab9fefa4e0d05f48144306e8cf71ec6372f2bf018e292"
+    },
+    {
+      "file": "fox/helmet.png",
+      "sha256": "11f84b10e1f0100b556424df1330fb2d81452bbe2cebd95427a27bef27243fe7"
+    },
+    {
+      "file": "fox/armor.png",
+      "sha256": "ce78fbf14c6d71d3fcf07a9149df18dfd97d545d6f664698be961097610f88c0"
+    },
+    {
+      "file": "fox/gloves.png",
+      "sha256": "c2ab5298b9bf40f2fe253ce3d9d9635ec4fec14c335a8bf57200a2b9e58316be"
+    },
+    {
+      "file": "fox/pants.png",
+      "sha256": "5b252657f70722485fadfca3bb51c6ba3d12d5052f6807ed347bb631d4fb213f"
+    },
+    {
+      "file": "fox/boots.png",
+      "sha256": "567b19da525917c58234029581da6bac7390c6640bcbd444f0eec64e2425d187"
+    },
+    {
+      "file": "phoenix/helmet.png",
+      "sha256": "7d3d6fdd1d972f4af272bb0950bb58cf5dfe4e6455c02b401358d556bb79e68c"
+    },
+    {
+      "file": "phoenix/armor.png",
+      "sha256": "65139e9a9f71554460913c42b132a70fd425e68ac03c6cede8c9435477ca1733"
+    },
+    {
+      "file": "phoenix/gloves.png",
+      "sha256": "c5d883763abdb2a4186e22ac09ecb3b43e619c4f0fe2d91b46e38b30ba2e8780"
+    },
+    {
+      "file": "phoenix/pants.png",
+      "sha256": "ba19a5c8ce501655619502be054957552533292e8698aaaf19b78f1190f00cbd"
+    },
+    {
+      "file": "phoenix/boots.png",
+      "sha256": "e8d108e88b6b559477248c38b8640939a09243e5b71ac7e34c6e12384ffa4dec"
+    }
+  ]
+}
