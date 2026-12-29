@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "64b34a834c7d8b12d2ddf78147bbfef64a21f598ea72f833cf225c04a0b3eb6e",
-      "bytes": 559,
+      "sha256": "9d41d3d69f9a8c7213c611a1197acce85e9ca839ce07ade777660b33cb108964",
+      "bytes": 546,
       "license": "LicenseRef-FD2-derivative",
       "source": {
         "kind": "generated",
