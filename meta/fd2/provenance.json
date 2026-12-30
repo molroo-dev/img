@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "369d543186a6a1f0379343fe52543352054e32fa180bc29638a84a68bf37b9a9",
-      "bytes": 751,
+      "sha256": "2bc1780efc378ce476cac34c52ae39071253639e9bca5c0e968e63ac77302457",
+      "bytes": 1150,
       "license": "LicenseRef-FD2-derivative",
       "source": {
         "kind": "generated",
@@ -989,6 +989,39 @@
         "record": "assets/png/characters/fd2-portraits/v001/README.md",
         "commit": "8fd25298e458aa7156052d0a0fe6d571d1629cbf",
         "tool": "unrecorded, expressions fitted by cut.py"
+      }
+    },
+    "title/mollu.webp": {
+      "sha256": "193d0c18358215ba547b6a52439e579c7e41c8a34c520ae98bfbe15601b7fd53",
+      "bytes": 206524,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-title/v001/README.md",
+        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "title/title.webp": {
+      "sha256": "d94d5989b9664b97cf1611414d1513d514a68081922f5ecb0c2f2fea4993c4ea",
+      "bytes": 430078,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-title/v001/README.md",
+        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "title/two.webp": {
+      "sha256": "db8dc0dd50d640da93b8d262b683af73a86cd7a2ff08e8ed0478e013e0edfb31",
+      "bytes": 120596,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-title/v001/README.md",
+        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d",
+        "tool": "Codex CLI image generation, bake.py"
       }
     }
   }
