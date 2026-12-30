@@ -1023,6 +1023,28 @@
         "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d",
         "tool": "Codex CLI image generation, bake.py"
       }
+    },
+    "ui/crests.webp": {
+      "sha256": "e7eed4b2aba5f66cdb354c64af2834a42fae2a71e00a781b5fe18b0cd948c21d",
+      "bytes": 20186,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-icons/v001/README.md",
+        "commit": "bc7d73baddaf1ab7c89df82dab204f0f79ca7f5d",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "ui/icons.webp": {
+      "sha256": "00b524824eeded41219156f27522dbdb173938d9c1cb0a1d47de3f504baaf7da",
+      "bytes": 203352,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-icons/v001/README.md",
+        "commit": "bc7d73baddaf1ab7c89df82dab204f0f79ca7f5d",
+        "tool": "Codex CLI image generation, bake.py"
+      }
     }
   }
 }
