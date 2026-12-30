@@ -12,6 +12,171 @@
         "tool": "unrecorded, expressions fitted by cut.py"
       }
     },
+    "camp/church-shut.webp": {
+      "sha256": "b2f67c6d15811778e1e70ffaf9545c7e1b14a73db1701a659b8ee0fe5dbfe546",
+      "bytes": 18092,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/church.webp": {
+      "sha256": "959197b1bab12da94897747f1b34c80727581acfc7bd2f5dcec20fd0350dd7c3",
+      "bytes": 420214,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/guide.webp": {
+      "sha256": "7d54e4f3a0f6e29fb31f9fd046d40a3289536257d5c3425bcefd9632358d8b64",
+      "bytes": 85436,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/icons.webp": {
+      "sha256": "4291dd6b96e056e589b00209a74fd34310e8ba2443025b1c2c5c392dccabbf8d",
+      "bytes": 58750,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/item-shut.webp": {
+      "sha256": "b524e6d76886582df875d325cb0015fde09a44b68373b7327625409fe62863ab",
+      "bytes": 20630,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/item.webp": {
+      "sha256": "956a5a0ab2aa0a2705fc3d1745cd5f2e56a03a8ddbff3748be7f2b10fd884b71",
+      "bytes": 334336,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/map-0.webp": {
+      "sha256": "c8c080a7a679c70756b651720ce251cbdb0955ae44b769ea8691566fc76fe4b7",
+      "bytes": 645270,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/map-1.webp": {
+      "sha256": "4687afa84ec430b92eb9040e6be85a378bd87ec388195382d8cea32b7f89b588",
+      "bytes": 627572,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/map-2.webp": {
+      "sha256": "0655a3079de995fac76d6fb5760b4cc2c8011841031c9085ef4649e78af390f5",
+      "bytes": 615888,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/secret-shut.webp": {
+      "sha256": "75dc4b08f4e47a935054a680c958e27a181ec5d94e02f0905c3be6e771e7473a",
+      "bytes": 14198,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/secret.webp": {
+      "sha256": "63f038f0f3f9c1e3be9b5e091b205bd48adc07323889aa07b50be35e63c9a8bf",
+      "bytes": 364940,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/tavern-shut.webp": {
+      "sha256": "3ff90d7cfa101cf3c18bc4eb8f064b66d4e656a71ae29690c6d4d4d5c5e363d6",
+      "bytes": 15618,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/tavern.webp": {
+      "sha256": "e1f5d19393a0146d4c8c818f0431e4059c42d22ffab9649e71063f1aa3665d13",
+      "bytes": 386206,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/weapon-shut.webp": {
+      "sha256": "d6876db5069fafcf9e107b9014a843fb26c70b2526af9b4644433096623ef1f5",
+      "bytes": 17650,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "camp/weapon.webp": {
+      "sha256": "d2205b59d4b512c1c2f29ee6da4b1c23c736d6be8b50c47651693b0622cb07f7",
+      "bytes": 432642,
+      "license": "LicenseRef-FD2-derivative",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-camp/v001/README.md",
+        "commit": "4dc37ad822ebaa936a42baa51be32a90bda90e7b",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
     "portraits/0.webp": {
       "sha256": "c1ebcf0e921da608dd23fa9f492369ae63efb9e767f434757e380f0c8422f640",
       "bytes": 87094,
