@@ -1210,6 +1210,17 @@
         "commit": "bc7d73baddaf1ab7c89df82dab204f0f79ca7f5d",
         "tool": "Codex CLI image generation, bake.py"
       }
+    },
+    "ui/settings.webp": {
+      "sha256": "21d5bc82ff94deff74ce49b6ff23b99a3f53b87c9910b1ebbbee4e4d432c67b1",
+      "bytes": 52672,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-icons/v002/README.md",
+        "commit": "692f17e81ee457c5e616809fda7cdc94275f50ce",
+        "tool": "Codex CLI image generation, bake.py"
+      }
     }
   }
 }
