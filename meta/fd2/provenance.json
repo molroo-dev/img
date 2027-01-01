@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "2bc1780efc378ce476cac34c52ae39071253639e9bca5c0e968e63ac77302457",
-      "bytes": 1150,
+      "sha256": "2689afe82cc505e2dc57d9b7cf13bb8253ad376183c7718b2100060706bdb359",
+      "bytes": 2203,
       "license": "LicenseRef-FD2-derivative",
       "source": {
         "kind": "generated",
@@ -1219,6 +1219,17 @@
         "kind": "generated",
         "record": "assets/png/ui/fd2-icons/v002/README.md",
         "commit": "692f17e81ee457c5e616809fda7cdc94275f50ce",
+        "tool": "Codex CLI image generation, bake.py"
+      }
+    },
+    "ui/world.webp": {
+      "sha256": "2746ac811c79a8d0312556254ac2ad2074bb4cec52a1a189504f351d2994e676",
+      "bytes": 200404,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "record": "assets/png/ui/fd2-icons/v003/README.md",
+        "commit": "f3ce44cbcfb0fa4b0e97e0c6ba66db020aae30e5",
         "tool": "Codex CLI image generation, bake.py"
       }
     }
